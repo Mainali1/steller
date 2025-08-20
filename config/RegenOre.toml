@@ -1,0 +1,41 @@
+
+["Configs for RegenOre Mod"]
+	#How long is  regen for Iron ore.
+	"Iron Regen Tick" = 2000
+	#How long is  regen for Deepslate Iron ore.
+	"Deepslate Iron Regen Tick" = 2000
+	#How long is  regen for Copper ore.
+	"Copper Regen Tick" = 2000
+	#How long is  regen for Deepslate Copper ore.
+	"Deepslate Copper Regen Tick" = 2000
+	#How long is  regen for Gold ore.
+	"Gold Regen Tick" = 2000
+	#How long is  regen for Deepslate Gold ore.
+	"Deepslate Gold Regen Tick" = 2000
+	#How long is  regen for Nether Gold ore.
+	"Nether Gold Regen Tick" = 2000
+	#How long is  regen for Diamond ore.
+	"Diamond Regen Tick" = 2000
+	#How long is  regen for Deepslate Diamond ore.
+	"Deepslate Diamond Regen Tick" = 2000
+	#How long is  regen for Emerald ore.
+	"Emerald Regen Tick" = 2000
+	#How long is  regen for Deepslate Emerald ore.
+	"Deepslate Emerald Regen Tick" = 2000
+	#How long is  regen for Coal ore.
+	"Coal Regen Tick" = 2000
+	#How long is  regen for Deepslate Coal ore.
+	"Deepslate Coal Regen Tick" = 2000
+	#How long is  regen for Lapis ore.
+	"Lapis Regen Tick" = 2000
+	#How long is  regen for Deepslate Lapis ore.
+	"Deepslate Lapis Regen Tick" = 2000
+	#How long is  regen for Redstone ore.
+	"Redstone Regen Tick" = 2000
+	#How long is  regen for Deepslate Redstone ore.
+	"Deepslate Redstone Regen Tick" = 2000
+	#How long is  regen for Deepslate Iron ore.
+	"Nether Quartz Regen Tick" = 2000
+	#Can regen ores that are already in the world.
+	"Can Vanilla Regen" = false
+

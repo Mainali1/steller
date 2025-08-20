@@ -1,0 +1,245 @@
+{
+	autofocus_id: "214D647C4918E13D"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tech_mods"
+	group: ""
+	id: "64B31D54C21D34E8"
+	images: [
+		{
+			height: 5.0d
+			image: "betterend:block/flavolite_runed_active_4"
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 4.0d
+			image: "kubejs:textures/quests/magic.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			alpha: 75
+			height: 17.0d
+			image: "kubejs:textures/quests/splash.png"
+			order: -2
+			rotation: 0.0d
+			width: 23.0d
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			height: 4.0d
+			image: "refinedstorage:block/network_receiver/cutouts/purple"
+			order: 2
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["In this quest, you'll embark on a magical journey into the enchanting realms of mystical and arcane mods. These mods introduce powerful spells, ancient artifacts, and mysterious dimensions that can transform your Minecraft world into a realm of wonder and sorcery. From mastering the art of spellcasting to summoning otherworldly creatures, you'll delve into the enchanting side of Minecraft. Get ready to explore the captivating and spellbinding possibilities that magic mods have to offer!"]
+			icon: {
+				Count: 1
+				id: "ars_additions:advanced_dominion_wand"
+				tag: { }
+			}
+			id: "214D647C4918E13D"
+			rewards: [{
+				id: "031264CD11551000"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "Spell crafting \\& more"
+			tasks: [{
+				id: "58F552A9D9CC938B"
+				title: "WIP"
+				type: "checkmark"
+			}]
+			title: "&dMagic Starts Here"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["214D647C4918E13D"]
+			description: ["Ars Nouveau is a magic mod inspired by Ars Magicka that allows players to craft their own spells, create magical artifacts, perform rituals, and much more."]
+			id: "5513B8281E672711"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08BAFD09CDF13BCB"
+					table_id: 3257286137767134486L
+					type: "random"
+				}
+				{
+					id: "17493EDB8856EA56"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "'Tech'nically MAGIC"
+			tasks: [{
+				id: "7647C283C8B110D8"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			title: "&dArs Nouveau"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["214D647C4918E13D"]
+			description: [
+				"Apotheosis is a content mod that allows you to become stronger than ever before, while trying to stay true to vanilla mechanics at heart. Every feature is carefully put together to feel cohesive and complete."
+				""
+				"Features range from simple changes, like taller sugarcane, to massive overhauls of core systems such as Enchanting."
+			]
+			icon: "apotheosis:ender_library"
+			id: "663B5408E4F4F141"
+			rewards: [
+				{
+					id: "1EAAAC5653E40B8F"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "apotheosis:apoth_chronicle"
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7578C96B5DD4F2C3"
+					table_id: 3257286137767134486L
+					type: "random"
+				}
+				{
+					id: "106CA76DB4C544D4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "I'm not OP, you are!"
+			tasks: [{
+				id: "1E2C4C8FC187721F"
+				item: "apotheosis:gem"
+				title: "Any Apotheosis Gem"
+				type: "item"
+			}]
+			title: "&dApotheosis"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["214D647C4918E13D"]
+			description: [
+				"Through a process called &6Godforged Infusion&r you can enchant a lot of unenchantable items, those items being:"
+				""
+				"&bSwords:&r "
+				"&oMeka-Tana, Red Katar, Red Matter Sword, Dark Matter Sword&r"
+				""
+				"&bBows:&r"
+				"&oMeka-Bow, Electric Bow&r"
+				""
+				"&bTools:&r"
+				"&oAtomic Disassembler, Meka-Tool, Red Morning Star&r"
+				""
+				"&bArmor Sets:&r"
+				"&oMeka-Suit, Gem Armor, Red Matter Armor, Dark Matter Armor&r"
+				""
+				"&bChestplate:&r"
+				"&oJetpack Armored&r"
+				""
+				"&bBoots:&r "
+				"&oFree Runners Armored&r"
+				""
+				"&bElytra:&r "
+				"&oHDPE Elytra&r"
+				""
+				"All items follow their Netherite counter part, this is also valid for all Dark and Red Matter tools. The only exception is the &lTools&r defined above which is based of the Draconic Staff."
+				""
+				"Hammers use the same enchantments as pickaxes."
+				""
+				"{@pagebreak}"
+				"{image:pa2_extras:textures/altar/base_altar.png width:825 height:536 align:center fit:true}"
+				""
+				"To start the process you need to build this altar, you have to have 2 source jars, a center platform with an arcane core underneath it, and 3 pedestals or platforms around it."
+				""
+				"The center piece detects things in a single block radius, and you can add up to 5 source jars."
+				""
+				"&lNote:&r The Source Jars can be Creative or from ME."
+				""
+				"{@pagebreak}"
+				"{image:pa2_extras:textures/altar/altar_items.png width:787 height:525 align:center fit:true}"
+				""
+				"Now, to use the altar you should add the item you want to enchant in the center, then add a &6Godforged Pearl&r and an &dInfused Dragon Breath&r."
+				""
+				"You need an &d&lInfused Archiveau&r to be in one of the 3 pedestals around the center, but it does not get consumed."
+				""
+				"The enchantment process is going to require levels and source, which is based on the enchants on your enchanted book. To know how much, you can left-click with the book on the center platform."
+				""
+				"{@pagebreak}"
+				"{image:pa2_extras:textures/altar/altar_result.png width:913 height:582 align:center fit:true}"
+				""
+				"To activate the ritual of the altar, you can right click the pedestal with the enchanted book. The requirements will be consumed, and the item will remain on the center platform with the enchantments applied. The item remains as you might want to add more books to it."
+				""
+				"That is it, have fun enchanting those OP items!"
+			]
+			icon: "ars_additions:enchanting_wixie_cauldron"
+			id: "1AA05277FF3EC40C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0DA3CD4E1F3A433C"
+					table_id: 3257286137767134486L
+					type: "random"
+				}
+				{
+					id: "301D16A037C81409"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "No longer unenchantable"
+			tasks: [
+				{
+					id: "68D0F44737A5037E"
+					item: "ars_nouveau:arcane_platform"
+					type: "item"
+				}
+				{
+					id: "22DEDF8DF23B8053"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "422FBC61CBC14454"
+					item: { Count: 2, id: "ars_nouveau:source_jar" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "5B7483372F366C76"
+					item: { Count: 3, id: "ars_nouveau:arcane_pedestal" }
+					type: "item"
+				}
+			]
+			title: "&6Godforged Infusion"
+			x: 0.0d
+			y: -2.0d
+		}
+	]
+	title: "&dMagic"
+}

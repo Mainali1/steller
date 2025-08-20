@@ -1,0 +1,21 @@
+{
+	  "Restriction Data": {
+	    "stage": "create_decoration", 
+	"modList": [
+	    "create_things_and_misc"
+
+	  ]
+	},
+	  "Settings": {
+	    "advancedTooltips": "NONE",
+	    "dropItemsFromInventory": true, 
+	    "dropArmorFromInventory": false, 
+	    "canPickupItems": false,
+	    "itemsPickupDelay": 15,
+	    "hideInJEI_REI": true,
+	    "canUseItems": false,
+	    "containerListWhitelist": false,
+	    "canBreakBlocks": false,
+	    "canRightClickBlocks": false
+      }
+}

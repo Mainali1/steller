@@ -1,0 +1,21 @@
+{
+	  "Restriction Data": {
+	    "stage": "gadgets", 
+	"modList": [
+	    "buildinggadgets2"
+
+	  ]
+	},
+	  "Settings": {
+	    "advancedTooltips": "NONE",
+	    "dropItemsFromInventory": true, 
+	    "dropArmorFromInventory": false, 
+	    "canPickupItems": false,
+	    "itemsPickupDelay": 15,
+	    "hideInJEI_REI": true,
+	    "canUseItems": false,
+	    "containerListWhitelist": false,
+	    "canBreakBlocks": false,
+	    "canRightClickBlocks": false
+      }
+}

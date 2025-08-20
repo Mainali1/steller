@@ -1,0 +1,14 @@
+{
+	icon: "projecte:red_alchemical_bag"
+	id: "01C554D826C0728D"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ item: "thermal:dynamo_stirling" }
+		{ item: "thermal:dynamo_numismatic" }
+		{ item: "thermal:dynamo_lapidary" }
+		{ item: "thermal:dynamo_magmatic" }
+		{ item: "createaddition:electric_motor" }
+	]
+	title: "Power"
+}

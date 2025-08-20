@@ -1,0 +1,21 @@
+{
+	icon: "projecte:gray_alchemical_bag"
+	id: "2621EC50F914F04D"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ count: 6, item: "pipez:item_pipe" }
+		{ count: 6, item: "pipez:fluid_pipe" }
+		{ count: 6, item: "pipez:energy_pipe" }
+		{ count: 6, item: "pipez:universal_pipe" }
+		{ item: "pipez:basic_upgrade" }
+		{ item: "pipez:improved_upgrade" }
+		{ item: "pipez:advanced_upgrade" }
+		{ item: "pipez:ultimate_upgrade" }
+		{ count: 6, item: "create:belt_connector" }
+		{ item: "fluxnetworks:basic_flux_storage" }
+		{ item: "fluxnetworks:herculean_flux_storage" }
+		{ count: 6, item: "thermal:energy_duct" }
+	]
+	title: "Logistics"
+}

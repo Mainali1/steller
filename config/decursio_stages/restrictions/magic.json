@@ -1,0 +1,25 @@
+{
+	  "Restriction Data": {
+	    "stage": "magic", 
+	"modList": [
+	    "ars_nouveau"
+
+	  ],
+	  "exceptionList": [
+	    { "item": "ars_nouveau:sourceberry_bush" },
+		{ "item": "ars_nouveau:worn_notebook" }
+	  ]
+	},
+	  "Settings": {
+	    "advancedTooltips": "NONE",
+	    "dropItemsFromInventory": true, 
+	    "dropArmorFromInventory": false, 
+	    "canPickupItems": false,
+	    "itemsPickupDelay": 15,
+	    "hideInJEI_REI": true,
+	    "canUseItems": false,
+	    "containerListWhitelist": false,
+	    "canBreakBlocks": false,
+	    "canRightClickBlocks": false
+      }
+}

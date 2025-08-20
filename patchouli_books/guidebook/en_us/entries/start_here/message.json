@@ -1,0 +1,18 @@
+{
+    "name": "Message from Creator",
+    "icon": "minecraft:paper",
+    "category": "patchouli:start_here",
+    "pages": [
+
+        {
+            "type": "text",
+            "text":  "Hello everyone, this is the creator, Padviper, here. I hope you enjoyed this modpack! This is my first modpack, and I poured countless hours into it, working day and night for a month. I sincerely hope you enjoy it. If you have any suggestions or criticisms, please don't hesitate to share them on our Discord server. Unfortunately, with the start of college, I won't be able to dedicate as much time to this project. Furthermore, this project hasn't generated any monetary gain, which has somewhat dampened my enthusiasm for it."
+        },
+        {
+            "type": "link",
+            "url": "https://ko-fi.com/padviper",
+            "link_text": "Please Donate",
+            "text": "If you've enjoyed the modpack and feel inclined, please consider donating to support its continued development. Your contributions will enable me to dedicate more time to improving the pack, making it the best it can be, and even potentially hiring others to add a wealth of custom content. Thank you all for playing my pack!"
+        }
+    ]
+}

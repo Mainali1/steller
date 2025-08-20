@@ -1,0 +1,21 @@
+{
+	  "Restriction Data": {
+	    "stage": "liquid_machine", 
+	"tagList": [
+	    "steller:create_liquid_machine"
+
+	  ]
+	},
+	  "Settings": {
+	    "advancedTooltips": "NONE",
+	    "dropItemsFromInventory": true, 
+	    "dropArmorFromInventory": false, 
+	    "canPickupItems": false,
+	    "itemsPickupDelay": 15,
+	    "hideInJEI_REI": true,
+	    "canUseItems": false,
+	    "containerListWhitelist": false,
+	    "canBreakBlocks": false,
+	    "canRightClickBlocks": false
+      }
+}

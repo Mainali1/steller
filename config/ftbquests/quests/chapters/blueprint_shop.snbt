@@ -1,0 +1,608 @@
+{
+	autofocus_id: "05C5D8D1308B893B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "blueprint_shop"
+	group: "69F2203A4E22ED8A"
+	id: "7D6A93FBF0ED4798"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "supplementaries:cannon"
+			id: "672EE34EAFEEF951"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p cannons true"
+					elevate_perms: true
+					icon: "supplementaries:cannon"
+					id: "667AA8968876943B"
+					silent: true
+					title: "Unlocked Blueprints"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "39FADB971711B4ED"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 1220L
+				disable_toast: true
+				id: "79C1683AF5D8D34D"
+				item: "numismatics:sun"
+				secret: true
+				task_screen_only: true
+				title: "Cannon Payment"
+				type: "item"
+			}]
+			title: "Purchase Cannon Blueprints ? "
+			x: -4.0d
+			y: -4.5d
+		}
+		{
+			icon: "create_enchantment_industry:disenchanter"
+			id: "30666B1AEE7CE5AF"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p enchantment true"
+					elevate_perms: true
+					icon: "create_enchantment_industry:disenchanter"
+					id: "3757C48F599CAA32"
+					silent: true
+					title: "Unlocked Blueprints"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "51DBE4C537514363"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 488L
+				disable_toast: true
+				id: "53834DA0B161BC6D"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Enchanter Payment"
+				type: "item"
+			}]
+			title: "Purchase Enchantment Blueprints ?"
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			icon: "createaddition:electric_motor"
+			id: "20B11BD0F2F18AE3"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p create_electricity true"
+					elevate_perms: true
+					icon: "createaddition:electric_motor"
+					id: "134EF7FC385312C6"
+					silent: true
+					title: "Unlocked Blueprients"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "38F6991466F9C7BC"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 366L
+				disable_toast: true
+				id: "28F0790F42EBF228"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Electrical Payment"
+				type: "item"
+			}]
+			title: "Purchase Electrical Blueprints ?"
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			icon: "create_factory_logistics:factory_fluid_gauge"
+			id: "5EDE3B2FF3600EEC"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p create_fluid true"
+					elevate_perms: true
+					icon: "create_factory_logistics:factory_fluid_gauge"
+					id: "51B3E4F16E299E9E"
+					silent: true
+					title: "Unlocked Blueprints"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "5B23856C22A50DB4"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 127L
+				disable_toast: true
+				id: "51DA0B0F72BE617A"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Fluid Payment"
+				type: "item"
+			}]
+			title: "Purchase Fluid Blueprints ?"
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			icon: "fluxnetworks:flux_core"
+			id: "5A433A50B1968EC3"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p flux true"
+					elevate_perms: true
+					icon: "fluxnetworks:flux_core"
+					id: "01024E550458876F"
+					silent: true
+					title: "Unlocked Blueprint"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "11BDBE1DDC054419"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 220L
+				id: "50024DB678B62146"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Flux Payment"
+				type: "item"
+			}]
+			title: "Purchase Flux transport Blueprints ?"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			icon: "createdeco:copper_hull"
+			id: "05C5D8D1308B893B"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p create_art true"
+					elevate_perms: true
+					icon: "createdeco:copper_hull"
+					id: "3A0A8D4711581D1A"
+					silent: true
+					title: "Unlocked Blueprint"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "472EEDECBD645A7A"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 146L
+				id: "3CFA583987CDA673"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Design Payment"
+				type: "item"
+			}]
+			title: "Purchase Design Blueprints ?"
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			icon: "railways:track_spruce"
+			id: "3873564939CCF325"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p trains true"
+					elevate_perms: true
+					icon: "create_things_and_misc:train_buffer"
+					id: "13780901FFAB655C"
+					silent: true
+					title: "Unlocked Blueprint"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "769E80A56F681C2F"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 341L
+				id: "2B2E1610219A61B1"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Rail Utility Payment"
+				type: "item"
+			}]
+			title: "Purchase Rail Utility Blueprints ?"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "create_things_and_misc:blaze_balloon_fire"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2B83B00904C1651D"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p create_decoration true"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "create_things_and_misc:blaze_balloon_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					id: "218E8A935EA4093D"
+					silent: true
+					title: "Unlocked Payment"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "4E45728307BEF058"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 173L
+				id: "025361A6F1BCCD1C"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Extra Product Payment"
+				type: "item"
+			}]
+			title: "Purchase Extra Thing Blueprints ?"
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					Parent: {
+						Items: [ ]
+						Size: 3
+					}
+				}
+				id: "protection_pixel:maneuveringwing"
+				tag: {
+					Damage: 0
+					Inventory: {
+						Items: [ ]
+						Size: 3
+					}
+				}
+			}
+			id: "3221940015596E4B"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p protection_pixel true"
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "protection_pixel:pneumaticgrenadelauncharm"
+						tag: {
+							Inventory: {
+								Items: [ ]
+								Size: 3
+							}
+						}
+					}
+					id: "563A7CCAA2DB6C04"
+					silent: true
+					title: "Unlocked Blueprint"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "17E9E14ECFDCDBCC"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 416L
+				id: "2B73EA154E64F729"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Protection Payment"
+				type: "item"
+			}]
+			title: "Purchase Protection Blueprints ?"
+			x: -4.0d
+			y: -5.5d
+		}
+		{
+			disable_toast: true
+			icon: "biggerreactors:uranium_block"
+			id: "3D750617BC7E8922"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p reactors true"
+					elevate_perms: true
+					icon: "biggerreactors:uranium_block"
+					id: "22473B489CC2E42D"
+					silent: true
+					team_reward: false
+					title: "Unlocked Blueprints"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "7402816826752F0F"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 1221L
+				id: "130786F515FA810A"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Reactor Payment"
+				type: "item"
+			}]
+			title: "Purchase Reactor Blueprints ?"
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["7FB79157CEC44636"]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "ad_astra:tier_4_rocket"
+				tag: {
+					BotariumData: {
+						StoredFluids: [{
+							Amount: 3000L
+							Fluid: "ad_astra:fuel"
+						}]
+					}
+				}
+			}
+			id: "4D7BE54FD6274F46"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p star true"
+					console: true
+					elevate_perms: true
+					icon: {
+						Count: 1
+						id: "ad_astra:tier_4_rocket"
+						tag: {
+							BotariumData: {
+								StoredFluids: [{
+									Amount: 3000L
+									Fluid: "ad_astra:fuel"
+								}]
+							}
+						}
+					}
+					id: "4AC180CFD877F789"
+					silent: true
+					title: "Unlocked Blueprints"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					exclude_from_claim_all: true
+					id: "37D9BECDFA8B1250"
+					ignore_reward_blocking: true
+					table_id: 1868866058184692616L
+					type: "loot"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 1221L
+				disable_toast: true
+				id: "1D5EA4AE81DACF09"
+				item: { Count: 1221, id: "numismatics:sun" }
+				task_screen_only: true
+				title: "Rocket Payment"
+				type: "item"
+			}]
+			title: "Buy Rocket Blueprint ?"
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			hide_dependent_lines: true
+			id: "7FB79157CEC44636"
+			tasks: [{
+				days: 120
+				disable_toast: true
+				id: "447A11CB5BA9E493"
+				secret: true
+				type: "questsadditions:days"
+			}]
+			x: 59.0d
+			y: -24.5d
+		}
+		{
+			disable_toast: true
+			hide_dependent_lines: true
+			id: "5C10D914C1C34C47"
+			rewards: [{
+				auto: "invisible"
+				command: "/blabber dialogue start steller:fruit @p"
+				console: true
+				elevate_perms: true
+				id: "51CD47BA364FE8ED"
+				silent: true
+				type: "command"
+			}]
+			tasks: [{
+				id: "5793DA8A670FC71D"
+				item: "ars_nouveau:sourceberry_bush"
+				type: "item"
+			}]
+			x: 29.0d
+			y: -47.0d
+		}
+		{
+			dependencies: ["5C10D914C1C34C47"]
+			disable_toast: true
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			hide_until_deps_complete: true
+			id: "2079446A6E512A48"
+			rewards: [
+				{
+					auto: "invisible"
+					command: "/astages add @p magic true true"
+					console: true
+					elevate_perms: true
+					id: "052ABC2E2AC5725A"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					id: "0BD5133445C2E185"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+			]
+			tasks: [{
+				disable_toast: true
+				elapsedTime: 3600L
+				id: "71D4386776A23EDB"
+				secret: true
+				type: "questsadditions:time"
+			}]
+			x: 30.0d
+			y: -47.0d
+		}
+		{
+			icon: "buildinggadgets2:gadget_building"
+			id: "5CDE7603168793B8"
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/decstages add @p gadgets true"
+					elevate_perms: true
+					icon: "buildinggadgets2:gadget_building"
+					id: "7B58D36BAE0B275F"
+					silent: true
+					title: "Unlocked Blueprint"
+					type: "command"
+				}
+				{
+					auto: "invisible"
+					command: "/blabber dialogue start steller:payments @p"
+					console: true
+					elevate_perms: true
+					id: "435DBBE890AF60E1"
+					silent: true
+					title: " "
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 190L
+				disable_toast: true
+				id: "74017C15FAE6B9A5"
+				item: "numismatics:sun"
+				task_screen_only: true
+				title: "Gadget Payment"
+				type: "item"
+			}]
+			title: "Purchase Gadget Blueprints ?"
+			x: 1.0d
+			y: -5.5d
+		}
+	]
+	subtitle: ["Unlock blueprints and buy items"]
+	title: "Blueprint Shop"
+}

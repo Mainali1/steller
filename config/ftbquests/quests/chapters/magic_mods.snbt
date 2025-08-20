@@ -1,0 +1,167 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "magic_mods"
+	group: ""
+	id: "46394ED1AAB98F9E"
+	images: [
+		{
+			height: 4.0d
+			image: "kubejs:textures/quests/tech.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -0.2d
+			y: -2.5d
+		}
+		{
+			alpha: 75
+			height: 17.0d
+			image: "kubejs:textures/quests/splash.png"
+			order: -2
+			rotation: 0.0d
+			width: 23.0d
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			height: 5.0d
+			image: "refinedstorage:block/relay/cutouts/cyan"
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Tech! In this quest, you'll dive into the exciting realm of technology-focused mods. These mods introduce a wide array of machines, devices, and automation tools that can transform your Minecraft experience. From crafting powerful equipment to automating resource production, you'll have the opportunity to harness the full potential of technology in your Minecraft adventures. Get ready to discover the innovative and game-changing possibilities that tech mods have to offer!"]
+			icon: "create:steam_engine"
+			id: "55F0473C3A77A993"
+			rewards: [{
+				id: "2741917F2F96EA6D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "Automation be free!"
+			tasks: [{
+				id: "408FD2F97AB06F81"
+				title: "WIP"
+				type: "checkmark"
+			}]
+			title: "&2Tech Starts Here"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55F0473C3A77A993"]
+			description: [
+				"Welcome to Create, a mod that provides a wide array of tools and blocks for building, decoration, and aesthetic automation in Minecraft. Our tech elements are designed to empower players with creative choices, allowing you to craft contraptions of animated components that work together in countless configurations. "
+				""
+				"With Create, the game doesn't confine you to user interfaces; instead, it encourages you to construct intricate systems with moving parts. Explore Create's in-game documentation, 'Ponder,' which will walk you through all the added mechanics and gadgets."
+			]
+			id: "7F15EE148401703F"
+			rewards: [
+				{
+					id: "733326770AB11A6D"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5E9261897ED9CB4D"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					id: "33FAFC2E677AF048"
+					item: "create:wrench"
+					type: "item"
+				}
+				{
+					id: "5ED469E7D0977917"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Relax and don't 'overstress'"
+			tasks: [
+				{
+					id: "6D109FEAEFDB74DF"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "4C3374CDC5F41161"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "7DE03CD988E56C69"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "41F2F4405DC218A1"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+				{
+					id: "0A5E3F873CFD40E4"
+					item: "create:water_wheel"
+					type: "item"
+				}
+				{
+					id: "19DA2F6D6BB5FA8B"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+			]
+			title: "&2Create"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55F0473C3A77A993"]
+			description: ["Explore the foundational Thermal Series mods, a decade-strong force in modded Minecraft. Unveil pioneering advancements, from Forge Energy to modular flexibility. Experience the evolving, tech-infused universe in this Core and Foundation module."]
+			id: "12A789C4D0DC8508"
+			rewards: [
+				{
+					count: 8
+					id: "00F3F0FA5D3B564C"
+					item: "thermal:energy_duct"
+					type: "item"
+				}
+				{
+					id: "50A9CD89D04ED731"
+					item: {
+						Count: 1
+						id: "thermal:wrench"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			subtitle: "The Thermal Evolution"
+			tasks: [
+				{
+					id: "2775F8CE0777951C"
+					item: "thermal:tinker_bench"
+					type: "item"
+				}
+				{
+					id: "1BA8F6113C88AC9C"
+					item: "thermal:dynamo_stirling"
+					type: "item"
+				}
+			]
+			title: "&2Thermal Series"
+			x: 3.0d
+			y: 0.0d
+		}
+	]
+	title: "&2Tech"
+}

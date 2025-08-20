@@ -1,0 +1,508 @@
+{
+	autofocus_id: "764C4D6535BDEFCE"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "useful_items"
+	group: ""
+	id: "6B91FC0BC2BC257E"
+	images: [
+		{
+			height: 4.0d
+			image: "kubejs:textures/quests/quality_of_life.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			alpha: 75
+			height: 17.0d
+			image: "kubejs:textures/quests/splash.png"
+			order: -2
+			rotation: 0.0d
+			width: 23.0d
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			height: 5.0d
+			image: "refinedstorage:block/relay/cutouts/orange"
+			rotation: 0.0d
+			width: 5.0d
+			x: -6.0d
+			y: 0.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["Sometimes, building large structures can be a little tedious, and take a lot of effort. Not all of us a great builders you know! Dire's Building Gadgets aims to make building a little bit easier."]
+			id: "77A815B084782AD1"
+			rewards: [
+				{
+					id: "04A902DFBD749C20"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "buildinggadgets2:buildinggadgets2book"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36D8E71405E7AC1F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Direwolf20 Approved"
+			tasks: [
+				{
+					id: "17E19D7CDC9D9053"
+					item: "buildinggadgets2:gadget_building"
+					match_nbt: false
+					type: "item"
+				}
+				{
+					id: "6520EACD82EAEA7B"
+					item: "buildinggadgets2:gadget_exchanging"
+					type: "item"
+				}
+				{
+					id: "3D0FCD2C6F87F763"
+					item: {
+						Count: 1
+						id: "buildinggadgets2:gadget_copy_paste"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "436ACC0A2006BF06"
+					item: {
+						Count: 1
+						id: "buildinggadgets2:gadget_cut_paste"
+						tag: {
+							pastereplace: 1b
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "751686F9F999B63F"
+					item: "buildinggadgets2:gadget_destruction"
+					type: "item"
+				}
+			]
+			title: "Building Gadgets"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			description: ["Enhance your Minecraft experience with these convenient quality of life mods. Streamline gameplay, improve inventory management, and simplify crafting with these handy additions. Explore the world more efficiently and enjoy a smoother adventure in Minecraft."]
+			icon: "create:clipboard"
+			id: "764C4D6535BDEFCE"
+			rewards: [
+				{
+					id: "412CB7C7FD1C8AAA"
+					item: {
+						Count: 1
+						id: "constructionwand:diamond_wand"
+						tag: {
+							Damage: 0
+							wand_options: { }
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B60A3B07C36D0CA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "Optimizing At Its Finest"
+			tasks: [{
+				id: "3664EACD9C19839F"
+				title: "Helpfull Items"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["Sophisticated backpacks is yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades. UPGRADE AWAY!"]
+			id: "1BA4593E1826A777"
+			rewards: [
+				{
+					id: "56A6D6026B077651"
+					item: "sophisticatedbackpacks:upgrade_base"
+					type: "item"
+				}
+				{
+					id: "26A9A0A2E9BC928D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "You can carry HOW much???"
+			tasks: [{
+				id: "1FDB49F202F45B4E"
+				item: "sophisticatedbackpacks:backpack"
+				match_nbt: false
+				type: "item"
+			}]
+			title: "Advanced Backpacks"
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["Do you want to build cool things in Minecraft, like a big sandstone castle, a fiery Nether fortress, a simple dirt house, or even a totem pole with funny diorite faces? Well, you're in the right place! We've got you covered for all your building ideas!"]
+			id: "46ADA718BA2413AA"
+			rewards: [
+				{
+					id: "7299A1AC0A4B1D2A"
+					item: "chipped:botanist_workbench"
+					type: "item"
+				}
+				{
+					id: "7E9C5A53A65452E4"
+					item: "chipped:loom_table"
+					type: "item"
+				}
+				{
+					id: "5BFE470144612838"
+					item: "chipped:alchemy_bench"
+					type: "item"
+				}
+				{
+					id: "6EE52AB85AFF6506"
+					item: "chipped:tinkering_table"
+					type: "item"
+				}
+				{
+					id: "75A644E7F4C16704"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Don't 'block' creativity"
+			tasks: [
+				{
+					id: "7F7168BD3500BAA6"
+					item: "chipped:glassblower"
+					type: "item"
+				}
+				{
+					id: "2DF4FEFBA5FF74B7"
+					item: "chipped:carpenters_table"
+					type: "item"
+				}
+				{
+					id: "4B1B08D423A06630"
+					item: "chipped:mason_table"
+					type: "item"
+				}
+			]
+			title: "Better Blocks"
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["This mod simplifies mob grinding by using various machines to push around mainupate and kill mobs, get their items and farm ex. after the innital cost and some mantainance, the farm works perfectly automatically."]
+			id: "3F65A43A7641875A"
+			rewards: [
+				{
+					id: "326B424727118CDE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3561399FBD4B6129"
+					table_id: 8858681397723566140L
+					type: "loot"
+				}
+			]
+			subtitle: "No more hassle, just continous farming"
+			tasks: [{
+				id: "16E6847C3D9D5176"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "mob_grinding_utils"
+					}
+				}
+				type: "item"
+			}]
+			title: "Farm Mobs With Ease"
+			x: -10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["The \"FramedBlocks\" mod for Minecraft, introduces various decorative and versatile blocks that can mimic the appearance of almost any other block in the game. These blocks come in a wide range of shapes, allowing players to customize their builds and add intricate details to their structures."]
+			id: "1A05063D95EB59D3"
+			rewards: [
+				{
+					id: "552BF6A54104A9DC"
+					item: "framedblocks:framed_hammer"
+					type: "item"
+				}
+				{
+					id: "2414882F4A09787A"
+					item: "framedblocks:framed_wrench"
+					type: "item"
+				}
+				{
+					id: "736D8C39CFA007B7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "'Frame' of reference!"
+			tasks: [{
+				id: "15F1F8C801EABE54"
+				item: "framedblocks:framed_cube"
+				type: "item"
+			}]
+			title: "Framed Blocks"
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["Chicken Feeds are a unique feature within the mod that allows players to click them onto chickens, resulting in the production of eggs. These eggs can be of either a Hostile farm or a Passive mob farm variety. When you click these eggs onto dirt blocks, they transform the area into a 5x5 spawning zone, with mob spawns dependent on the specific conditions required by the mobs. For Passive mob farms, it's important to note that grass may grow over time, so periodically clearing the grass is necessary to facilitate mob spawning."]
+			id: "2EE2CC9B64908EF8"
+			rewards: [
+				{
+					id: "2E2BB3BFABFB2532"
+					item: "mob_grinding_utils:solid_xp_baby"
+					type: "item"
+				}
+				{
+					id: "3B55F8B924E69BD7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "55A1584443FE8278"
+					item: "mob_grinding_utils:gm_chicken_feed"
+					type: "item"
+				}
+				{
+					id: "7AA29C3A2C321576"
+					item: "mob_grinding_utils:gm_chicken_feed_cursed"
+					type: "item"
+				}
+			]
+			title: "Easy Mob Farms"
+			x: -10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: ["Why bother with stairs when you can effortlessly teleport to a higher location or perform an impressive single-jump or crouch maneuver!"]
+			id: "34A29B45B62CCADE"
+			rewards: [
+				{
+					count: 2
+					id: "60A4ACCAF70F69D6"
+					item: "elevatorid:elevator_white"
+					type: "item"
+				}
+				{
+					id: "7BEDEF00506DB420"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Going Places"
+			tasks: [{
+				id: "6E3694304A43D937"
+				item: "elevatorid:elevator_white"
+				match_nbt: false
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: [
+				"With the Use of waystones you can quickly travel from one place to another with just a click (and some experience) "
+				""
+				"To go to your destination, click on the waystone and select the ones you have previously saved and click on it to reach it. "
+			]
+			id: "40A262250EDD876A"
+			rewards: [
+				{
+					id: "105536D7795E4634"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78943932F660FC42"
+					table_id: 8858681397723566140L
+					type: "loot"
+				}
+			]
+			subtitle: "Why walk when you can PORT!"
+			tasks: [{
+				id: "24AB7CBA80B690D1"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "waystones"
+					}
+				}
+				type: "item"
+			}]
+			title: "Fast Travel"
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: [
+				"The Slingshot Mod introduces a fascinating tool to your Minecraft adventures. This unique tool allows you to shoot blocks with precision and creativity."
+				""
+				"&lQuick Charge:&r Speed up your block-shooting abilities, making building and designing faster and more efficient."
+				""
+				"&lMulti Shot:&r Shoot multiple blocks simultaneously, enabling you to create intricate structures with ease."
+				""
+				"&lStasis:&r Discover the exclusive Stasis enchantment, obtainable in end cities. Slingshots enchanted with Stasis gain remarkable capabilities. They can shoot blocks in a perfectly straight line, defying gravity. Additionally, projectiles fired from a Stasis-enchanted Slingshot will display a white block outline, providing a clear preview of where they will land."
+			]
+			id: "2BB0CEB2BDCB2F06"
+			rewards: [
+				{
+					id: "16A9692029847A65"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "supplementaries:stasis"
+								lvl: 1s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "797E45CD30F00060"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Don't Go YEETING Crates"
+			tasks: [{
+				id: "0F753EB858F41FA8"
+				item: {
+					Count: 1
+					id: "supplementaries:slingshot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			description: [
+				"&lPlacement of Mega Torches:&r One of the primary features of the mod is the ability to craft and place \"Mega Torches.\" These torches emit an exceptionally high level of light, preventing hostile mobs from spawning within a certain radius. They are useful for creating safe zones around your base or in specific areas."
+				""
+				"&lFeral Flare Lanterns:&r This mod also introduces Feral Flare Lanterns, which can be used to repel hostile mobs within a designated range. They provide an alternative way to keep your surroundings safe from threats."
+				""
+				"&lLantern Control:&r TorchMaster offers control over lanterns' behavior, allowing players to customize their settings. You can adjust lanterns to function as Mega Torches, Feral Flare "
+			]
+			id: "7A627A935A840AC4"
+			rewards: [
+				{
+					id: "5B24052F1048D18D"
+					item: "torchmaster:frozen_pearl"
+					type: "item"
+				}
+				{
+					id: "162335D3CCA4DA01"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Light Up The Night"
+			tasks: [
+				{
+					id: "2C0D327D36ACC7B4"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+				{
+					id: "456076F494546BED"
+					item: "torchmaster:dreadlamp"
+					type: "item"
+				}
+				{
+					id: "776957A696A60B2A"
+					item: "torchmaster:feral_flare_lantern"
+					type: "item"
+				}
+			]
+			title: "Torchmaster"
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["764C4D6535BDEFCE"]
+			id: "7F87DA5E70323961"
+			rewards: [{
+				id: "22C1CE724FF283F0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Just like Tinkers!"
+			tasks: [
+				{
+					id: "2F77B7755CF802FB"
+					item: {
+						Count: 1
+						id: "create_sa:slime_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "00CB468B8FBF8A14"
+					item: {
+						Count: 1
+						id: "create_sa:slime_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -10.5d
+			y: 2.0d
+		}
+	]
+	title: "&fQuality Of Life"
+}

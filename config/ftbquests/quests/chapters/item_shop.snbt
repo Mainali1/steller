@@ -1,0 +1,444 @@
+{
+	autofocus_id: "5613A42395E9B818"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "item_shop"
+	group: "69F2203A4E22ED8A"
+	id: "0D49D5EA5EC89166"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "legendarysurvivaloverhaul:plaster"
+			id: "6F773933AE127116"
+			rewards: [{
+				auto: "no_toast"
+				id: "7CF04F257C02911A"
+				item: "legendarysurvivaloverhaul:plaster"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 5L
+					disable_toast: true
+					id: "4BFB2DB46697A057"
+					item: "numismatics:spur"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 30L
+					id: "110467BFFF01B218"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Plaster"
+			x: -2.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "simpleradio:transceiver"
+				tag: { }
+			}
+			id: "01620680F7D9E416"
+			rewards: [{
+				auto: "no_toast"
+				id: "2B92B70053ECE4AF"
+				item: {
+					Count: 1
+					id: "simpleradio:transceiver"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					disable_toast: true
+					id: "61F627E2E0195145"
+					item: "numismatics:sun"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "3126E0764F112981"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Transceiver"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "simpleradio:radiosmither"
+			id: "12036E8277595FB3"
+			rewards: [{
+				auto: "no_toast"
+				id: "55F21F2C7541F9AF"
+				item: "simpleradio:radiosmither"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 20L
+					disable_toast: true
+					id: "35E3BAFF08437003"
+					item: "numismatics:sun"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "677FB019F8969AF3"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Radiosmithing Station"
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "simpleradio:radio"
+				tag: { }
+			}
+			id: "0642B0F2D3A1A3EE"
+			rewards: [{
+				auto: "no_toast"
+				id: "5EB98F859EC727FD"
+				item: {
+					Count: 1
+					id: "simpleradio:radio"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 10L
+					disable_toast: true
+					id: "113F399D8DA8C4AF"
+					item: "numismatics:sun"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "3B7BC931E1844711"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Radio"
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "simpleradio:speaker"
+				tag: { }
+			}
+			id: "5613A42395E9B818"
+			rewards: [{
+				auto: "no_toast"
+				id: "2368BDB3A7856CF2"
+				item: {
+					Count: 1
+					id: "simpleradio:speaker"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 12L
+					disable_toast: true
+					id: "23BEBE8EED710326"
+					item: "numismatics:crown"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "19FC175C559324C5"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Speaker"
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "simpleradio:microphone"
+				tag: { }
+			}
+			id: "741EF690AF11F659"
+			rewards: [{
+				auto: "no_toast"
+				id: "1A92B69A17BB67ED"
+				item: {
+					Count: 1
+					id: "simpleradio:microphone"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					disable_toast: true
+					id: "4076B59364B2B232"
+					item: "numismatics:crown"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "7C423E5C4DF7F052"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Microphone"
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "simpleradio:frequencer"
+			id: "16B568CA6673694A"
+			rewards: [{
+				auto: "no_toast"
+				id: "7F8AC66E323F6AED"
+				item: "simpleradio:frequencer"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 60L
+					disable_toast: true
+					id: "55DC8A5FF86CFA9C"
+					item: "numismatics:cog"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "64F00563573D9F01"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Frequencer"
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "simpleradio:antenna"
+			id: "7FBBDF4D9D0A3828"
+			rewards: [{
+				auto: "no_toast"
+				id: "41B86E5FD973F712"
+				item: "simpleradio:antenna"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 15L
+					disable_toast: true
+					id: "389242698EF30234"
+					item: "numismatics:cog"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 3600L
+					id: "7D66A9E2D2C1D0EA"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Antenna"
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "farmersdelight:rich_soil"
+			id: "2DDF1E6FCF9A3F5D"
+			rewards: [{
+				auto: "no_toast"
+				count: 5
+				id: "226DF533D0B4D9DA"
+				item: "farmersdelight:rich_soil"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 6L
+					disable_toast: true
+					id: "6A04AABE0DF7787C"
+					item: { Count: 6, id: "numismatics:cog" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 20L
+					id: "4E08BE301899940B"
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Rich Soil"
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "legendarysurvivaloverhaul:cold_string"
+			id: "62719F94A1B3D1E5"
+			rewards: [{
+				auto: "no_toast"
+				count: 5
+				id: "66B5B584B5A804F9"
+				item: "legendarysurvivaloverhaul:cold_string"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					disable_toast: true
+					id: "24E22BD80561E805"
+					item: "numismatics:cog"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 60L
+					id: "641B7C0CED215916"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Cold String"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "legendarysurvivaloverhaul:warm_string"
+			id: "474534DCA4F0DBDE"
+			rewards: [{
+				auto: "no_toast"
+				count: 5
+				id: "1A46E324AFC03179"
+				item: "legendarysurvivaloverhaul:warm_string"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					disable_toast: true
+					id: "141C5B51061E2B2E"
+					item: "numismatics:cog"
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 60L
+					id: "756AEB926181C197"
+					secret: true
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Warm String"
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			disable_toast: true
+			icon: "fluxnetworks:flux_dust"
+			id: "600C3E3788A210F9"
+			rewards: [{
+				auto: "no_toast"
+				count: 4
+				id: "4918E08682E7CF93"
+				item: "fluxnetworks:flux_dust"
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 9L
+					disable_toast: true
+					id: "688D92C359C1681C"
+					item: { Count: 9, id: "numismatics:crown" }
+					type: "item"
+				}
+				{
+					disable_toast: true
+					elapsedTime: 30L
+					id: "02B9CC1DD462FB36"
+					title: "Delivery Time"
+					type: "questsadditions:time"
+				}
+			]
+			title: "Buy Flux Dust"
+			x: -1.5d
+			y: 0.0d
+		}
+	]
+	title: "Item Shop"
+}

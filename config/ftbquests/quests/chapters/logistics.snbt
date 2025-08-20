@@ -1,0 +1,231 @@
+{
+	autofocus_id: "4AEDC2855CCFBDCD"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "logistics"
+	group: ""
+	id: "2B342C114029AC3A"
+	images: [
+		{
+			height: 4.0d
+			image: "kubejs:textures/quests/logistics.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			alpha: 75
+			height: 17.0d
+			image: "kubejs:textures/quests/splash.png"
+			order: -2
+			rotation: 0.0d
+			width: 23.0d
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			height: 5.0d
+			image: "refinedstorage:block/relay/cutouts/light_blue"
+			rotation: 0.0d
+			width: 5.0d
+			x: 1.0d
+			y: -1.0d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4AEDC2855CCFBDCD"]
+			description: ["Master fluid and item transport with Pipez Mod. Build networks of pipes to automate resource logistics and power your machines efficiently. Simplify your base management and enhance production with intuitive pipe systems."]
+			id: "5F2C14BE04680D8E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7EF2E32AAC95C10F"
+					table_id: 2747737080193151053L
+					type: "random"
+				}
+				{
+					id: "7A4AD96A9D273828"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Simple \\&\\ Powerfull"
+			tasks: [{
+				id: "13CFCBD6680A79DB"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "pipez"
+					}
+				}
+				title: "Pipez"
+				type: "item"
+			}]
+			title: "Pipez"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4AEDC2855CCFBDCD"]
+			description: ["Connect, transfer, and manage energy and fluids with precision. From pipes to conduits, streamline your systems and let your energy flow with flair!"]
+			id: "5C39D9D418218FFB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E2BA101B199FA6B"
+					table_id: 2747737080193151053L
+					type: "random"
+				}
+				{
+					id: "4F0F79030DDB1BBA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Dynamic Energy"
+			tasks: [
+				{
+					id: "36EDDB91BFC059CF"
+					item: "thermal:energy_duct"
+					type: "item"
+				}
+				{
+					id: "728FD7433CA2094E"
+					item: "thermal:fluid_duct"
+					type: "item"
+				}
+				{
+					id: "388412B0CD6854F2"
+					item: "thermal:servo_attachment"
+					type: "item"
+				}
+				{
+					id: "1B668F0FB76523AC"
+					item: "thermal:filter_attachment"
+					type: "item"
+				}
+			]
+			title: "Thermal Dynamics"
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4AEDC2855CCFBDCD"]
+			description: [
+				"Streamline item transportation with Create's Conveyor Belts. Effortlessly move items across your workshop or base, reducing manual effort and increasing efficiency."
+				""
+				"Master fluid management with Create's Fluid Pipes. Construct intricate networks to transport liquids across your installations, ensuring precise control and efficiency."
+			]
+			id: "5FE1E9AED9F818A7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3080B75AC2604566"
+					table_id: 2747737080193151053L
+					type: "random"
+				}
+				{
+					id: "52D0A18E0A962484"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Createovations"
+			tasks: [
+				{
+					id: "6DEFE30D7F65F61D"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					id: "6F2B0F21EDBA3A12"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					id: "5610345BB63BE6A6"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					id: "079604A96E7CD15A"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+				{
+					id: "6E78060244D1E0ED"
+					item: "create:smart_fluid_pipe"
+					type: "item"
+				}
+				{
+					id: "1EA8FA11D7408D8D"
+					item: "create:mechanical_pump"
+					type: "item"
+				}
+			]
+			title: "Mechanical Conveyance"
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4AEDC2855CCFBDCD"]
+			description: ["Harness the power of Item Collectors, Vacuumulators, and Absorption Hoppers to effortlessly gather resources from your surroundings. Perfect for maintaining order and efficiency in your automated systems."]
+			id: "0D2C3D1BD9BAD133"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "27894CE1F67E2D76"
+					table_id: 2747737080193151053L
+					type: "random"
+				}
+				{
+					id: "45EE4A6992CDCCB8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Automated Item Collection"
+			tasks: [
+				{
+					id: "50149C18119FD7F5"
+					item: "mob_grinding_utils:absorption_hopper"
+					type: "item"
+				}
+				{
+					id: "161358D61FF83DFA"
+					item: "thermal:device_collector"
+					type: "item"
+				}
+			]
+			title: "Suck It Up!"
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			description: ["Explore logistical mods that streamline item management and automate processes, enhancing efficiency and organization in your worlds."]
+			icon: "supplementaries:cog_block"
+			id: "4AEDC2855CCFBDCD"
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "Efficiency Through Automation"
+			tasks: [{
+				id: "063864AF89FD193E"
+				title: "How To Logistics"
+				type: "checkmark"
+			}]
+			title: "Logistical Mods"
+			x: 1.0d
+			y: -1.0d
+		}
+	]
+	title: "Logistics"
+}

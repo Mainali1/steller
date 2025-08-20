@@ -1,0 +1,617 @@
+{
+	autofocus_id: "47A503F1E8CEBC7A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: ""
+	id: "7ECFFDB1D16508EF"
+	images: [
+		{
+			height: 3.5d
+			image: "kubejs:textures/quests/starting_out.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -2.75d
+			y: -8.660714285714285d
+		}
+		{
+			height: 2.0d
+			image: "refinedstorage:block/network_transmitter/cutouts/white"
+			rotation: 0.0d
+			width: 2.0d
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			height: 4.5d
+			image: "refinedstorage:block/relay/cutouts/green"
+			rotation: 0.0d
+			width: 4.5d
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			alpha: 75
+			height: 17.0d
+			image: "kubejs:textures/quests/splash.png"
+			order: -2
+			rotation: 0.0d
+			width: 23.0d
+			x: -3.5d
+			y: -5.5d
+		}
+		{
+			height: 2.0d
+			image: "refinedstorage:block/network_receiver/cutouts/brown"
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			height: 2.0d
+			image: "refinedstorage:block/network_transmitter/cutouts/purple"
+			rotation: 0.0d
+			width: 2.0d
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			height: 2.0d
+			image: "refinedstorage:block/network_transmitter/cutouts/red"
+			rotation: 0.0d
+			width: 2.0d
+			x: -0.5d
+			y: -4.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Dive into a meticulously crafted modpack focused on automation and EMC optimization. "
+				""
+				"Harness powerful mods to automate resource gathering, processing, and crafting, reducing the grind and enhancing your gameplay experience. Master the art of EMC management, turning raw materials into valuable resources effortlessly. "
+				""
+				"From complex machinery to magical transformations, this modpack offers the perfect blend of technology and mysticism, providing endless opportunities for innovation and efficiency."
+			]
+			id: "47A503F1E8CEBC7A"
+			rewards: [{
+				auto: "no_toast"
+				id: "7572A5E2F7F56011"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "Questing Your Way!"
+			tasks: [{
+				icon: "farmersdelight:brown_canvas_sign"
+				id: "46B820E552DE13B2"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			title: "Welcome To Steller"
+			x: -5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["47A503F1E8CEBC7A"]
+			description: [
+				"While holding the default &oGrave &rkey "
+				"( ` ), located under the &oESC &rkey on most keyboards, look at the blocks you want to mine. Ultimine will highlight the blocks within its range that will be mined together."
+				""
+				"Break the highlighted blocks by mining normally. Ultimine will break all the connected blocks of the same type within its range, saving you time and effort."
+				""
+				"You can configure the shape and size of the Ultimine area by holding the activation key and &oShift &rat the same time and using the scroll wheel or the up and down arrow keys. "
+			]
+			id: "178E5471B197AB43"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "300FAEB08CA674F2"
+					table_id: 8858681397723566140L
+					type: "random"
+				}
+				{
+					id: "4498F748C27CC562"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Log-in to Log-out!"
+			tasks: [{
+				id: "22ED1EDB08BDBD0A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:logs"
+					}
+				}
+				title: "Any #minecraft:logs"
+				type: "item"
+			}]
+			title: "Tree-mendous Strength"
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["178E5471B197AB43"]
+			description: ["When you go mining, just play the game and have fun. Remember, many items have EMC values, so use your Transmutation Table to store most of your mined resources efficiently."]
+			id: "285E24E41CE6850A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "55B3F3C207E8C399"
+					table_id: 7093567213222584249L
+					type: "random"
+				}
+				{
+					id: "0458875B6455FEFE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Ore-some Adventures Await!"
+			tasks: [{
+				id: "07EAD5EFCB031E0D"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:cobblestone"
+					}
+				}
+				title: "Any #forge:cobblestone"
+				type: "item"
+			}]
+			title: "Cave-in Your Enthusiasm"
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["285E24E41CE6850A"]
+			description: [
+				"To travel to the Nether, build a Nether Portal using obsidian and light it with flint and steel. Once there, be prepared for tough enemies and hazardous terrain. "
+				""
+				"Gather valuable resources, and remember to keep a way back to your portal safe."
+			]
+			id: "41D5B490E66A8181"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08DAA6F9915B1DEC"
+					table_id: 7093567213222584249L
+					type: "random"
+				}
+				{
+					id: "3D8647BB5931503F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Hellishly Good Time"
+			tasks: [
+				{
+					id: "554DFD12EAD5D625"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					dimension: "minecraft:the_nether"
+					id: "47ECD1ABD5200B0C"
+					type: "dimension"
+				}
+			]
+			title: "Hot Pursuit"
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["285E24E41CE6850A"]
+			description: [
+				"Discovering an ancient city requires exploring deep caves. Once found, prepare for the challenge of the Warden. Equip yourself with powerful gear, move carefully to avoid detection, and be ready for a tough fight. "
+				""
+				"The rewards in the ancient city are worth the risk!"
+			]
+			id: "1FC8B36BF5370644"
+			rewards: [
+				{
+					id: "30060DC20F4D812A"
+					table_id: 7093567213222584249L
+					type: "random"
+				}
+				{
+					id: "494EF86D2BDB21EA"
+					type: "random"
+				}
+				{
+					id: "504B3AA416F736CD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Deep Dark Dance-off!"
+			tasks: [
+				{
+					id: "36F1736BC0DE231C"
+					structure: "#minecraft:ancient_city"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:warden"
+					id: "2ED149F8995F6DCC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Warden Wrangling"
+			x: -0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6BB6B7B38F548C6F"]
+			description: [
+				"&dNow, you might not spawn on the Dragon's Protected Island, but you can seek her out when you are ready! You can always find the Main End Island at coordinates &60x, 0z &din the End!"
+				""
+				"&e&lHEAR THE BELL RING!"
+				""
+				"&rWhen facing the Ender Dragon, consider using a knife from Farmer's Delight. This weapon will give you better rewards upon the Dragon's defeat. "
+				""
+				"Prepare well, destroy the end crystals, and take down the dragon to reap the enhanced rewards."
+			]
+			id: "6C9F091C8D55983D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "42F52B85159E8468"
+					table_id: 3061426813690536000L
+					type: "random"
+				}
+				{
+					id: "5A162D46A1A9FC8A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Ender-sational!"
+			tasks: [
+				{
+					id: "619CC1EF0CD2D2F9"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							Parent: { }
+						}
+						id: "projecte:swiftwolf_rending_gale"
+						tag: {
+							StoredEMC: 64L
+							UnprocessedEMC: 0.0d
+						}
+					}
+					type: "item"
+				}
+				{
+					dimension: "minecraft:the_end"
+					id: "5FAFA72960FF3CF5"
+					type: "dimension"
+				}
+			]
+			title: "Wheres the DRAGON?"
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1FC8B36BF5370644"]
+			description: [
+				"Defeat the Warden and rip out its heart to unlock the portal to the Deeper Darker Dimension. In this perilous realm, you'll face even more skulk-covered mobs and explore eerie structures. "
+				""
+				"Prepare for an even greater challenge and greater rewards."
+			]
+			id: "2AF4515C1608200E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "448A2E50C76BB0FA"
+					table_id: 3061426813690536000L
+					type: "random"
+				}
+				{
+					id: "0E827F8401026935"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Deep Dark Secrets Await!"
+			tasks: [
+				{
+					id: "1105F8E9E1C73D76"
+					item: "deeperdarker:heart_of_the_deep"
+					type: "item"
+				}
+				{
+					dimension: "deeperdarker:otherside"
+					id: "7D05F73BFEDAA2F7"
+					type: "dimension"
+				}
+			]
+			title: "Darkness Descends"
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["285E24E41CE6850A"]
+			description: [
+				"The Moon is a space body filled with many brand new blocks and ore. There's even quite a few structures to show how much your ancestors achived and its own inhabitance the lunarians. to reach it you must have a minimum of tier one rocket and a space suit. Due to low gravity you can jump upto 5 blocks high. and there is lack of oxygen in the moon. "
+				""
+				"Note: If you are trying to build a base having oxygen generator is essental to stop tasking damage. "
+				""
+				"&6To get out you need ad"
+			]
+			id: "36FC80FC020C0E9F"
+			rewards: [
+				{
+					id: "0C56FF8E8D8C7A1C"
+					table_id: 7093567213222584249L
+					type: "random"
+				}
+				{
+					id: "1AF7A64E2051C18A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Reaching The Stars"
+			tasks: [
+				{
+					id: "55239FEDCB23164F"
+					item: {
+						Count: 1
+						id: "ad_astra:space_suit"
+						tag: {
+							BotariumData: {
+								StoredFluids: [{
+									Amount: 1000L
+									Fluid: "ad_astra:oxygen"
+								}]
+							}
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "18F0B4544E586D03"
+					item: {
+						Count: 1
+						id: "ad_astra:tier_1_rocket"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					dimension: "ad_astra:moon"
+					id: "4A1D3D10C3522525"
+					type: "dimension"
+				}
+			]
+			title: "Lunar Adventures"
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6C9F091C8D55983D"]
+			description: [
+				"After defeating the Ender Dragon, locate an End City by exploring the outer islands of the End. Look for tall, tower-like structures. Inside, search for an End Ship, where you'll find the "
+				""
+				"Elytra—wings that allow you to glide through the air and explore the world from above and craft much better ways of FLYING!"
+			]
+			id: "446317CC97CDB685"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "230D4943AD86E292"
+					table_id: 7093567213222584249L
+					type: "random"
+				}
+				{
+					id: "2DC55420BEDADC82"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "square"
+			subtitle: "Winging It!"
+			tasks: [
+				{
+					id: "47E7A3DFA9D5AD9F"
+					structure: "#minecraft:end_city"
+					type: "structure"
+				}
+				{
+					id: "14AEE915C1FBE3BB"
+					item: {
+						Count: 1
+						id: "minecraft:elytra"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Sky's the Limit"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["47A503F1E8CEBC7A"]
+			description: ["You can use this toggle to turn on and off Dynamic Lights allowing you to see in the dark underground while holding a torch or other light block/item!"]
+			icon: "minecraft:lantern"
+			id: "78C8D66936F00A3A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21C49A73E4796731"
+				table_id: 2498454672905478271L
+				type: "choice"
+			}]
+			subtitle: "LET THERE BE LIGHT!"
+			tasks: [{
+				id: "593738F4F177C3ED"
+				title: "Dynamic Lights"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["285E24E41CE6850A"]
+			description: ["In the depths of your Minecraft world, the Integrated Stronghold mod enhances the ancient stronghold with new secrets and challenges."]
+			icon: "supplementaries:statue"
+			id: "6BB6B7B38F548C6F"
+			rewards: [
+				{
+					id: "3329A2C673086DFC"
+					item: {
+						Count: 1
+						id: "minecraft:written_book"
+						tag: {
+							author: "ChosenArchitect"
+							display: { }
+							pages: [
+								"{\"extra\":[{\"text\":\"In ancient halls of stone and might,\\nA secret lies beyond your sight.\\nWhere walls are strong and shadows play,\\nAn \"},{\"bold\":true,\"text\":\"elevator\"},{\"text\":\" hides the way.\"}],\"text\":\"\"}"
+								"{\"extra\":[{\"text\":\"Search the place where floors descend,\\nFor hidden doors that twist and bend.\\nA shaft concealed in shadows deep,\\nWhere \"},{\"bold\":true,\"text\":\"secrets\"},{\"text\":\" and adventures sleep.\\nBrave the traps and winding \"},{\"bold\":true,\"text\":\"maze\"},{\"text\":\",\\nWith wits and courage to amaze.\"}],\"text\":\"\"}"
+								"{\"extra\":[{\"text\":\"For those who navigate this path,\\nThe End portal shall end your wrath.\\nBegin your quest \"},{\"bold\":true,\"text\":\"in\"},{\"text\":\" halls so old,\\nSeek the\"},{\"bold\":true,\"text\":\" lift\"},{\"text\":\" that's silent, cold.\"}],\"text\":\"\"}"
+								"{\"extra\":[{\"text\":\"Find the \"},{\"bold\":true,\"text\":\"door\"},{\"text\":\" to secret ways,\\nTo the End, where dragons blaze.\"}],\"text\":\"\"}"
+							]
+							resolved: 1b
+							title: "Stronghold Riddle"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66911D9895540AED"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Unveil the Secret Path to the End"
+			tasks: [{
+				id: "25A16602D609C98D"
+				structure: "integrated_stronghold:stronghold"
+				title: "Find the Stronghold"
+				type: "structure"
+			}]
+			title: "The Hidden Passage"
+			x: -0.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"When using &6Building Gadgets&r avoid copying or cutting any block entity. These would be entities that contain inventory, have some functionality like holding items, moving things around, etc."
+				""
+				"&eDoing this can crash your game, the well-known blocks that cause crashes: "
+				"&7-&r Some &3Create&r blocks, at least from the addons, also tend to cause crashes"
+			]
+			disable_toast: true
+			icon: "buildinggadgets2:gadget_building"
+			id: "50E7EC4B8A28BBEB"
+			rewards: [{
+				id: "139073885121FE27"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Things not to do with building gadgets"
+			tasks: [{
+				id: "106CDBA2FD4205F5"
+				type: "checkmark"
+			}]
+			title: "Building Gadgets Tips"
+			x: -9.0d
+			y: -5.5d
+		}
+		{
+			description: [
+				"If your block placers, breakers and others that use &efake players&r aren't working you need to change your &3FTB Teams&r setting."
+				""
+				"1. Go to &3FTB Teams&r menu"
+				"2. Click the cog/gear on the top right"
+				"3. Change the &eAllow All Fake Player&r config to &aalways&r."
+			]
+			disable_toast: true
+			icon: "minecraft:player_head"
+			id: "3A9CBE5E2F675A1A"
+			rewards: [{
+				id: "72F1D855BCE72D88"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Make block placers/breakers work"
+			tasks: [{
+				id: "10875A746B166B45"
+				type: "checkmark"
+			}]
+			title: "Fake Players"
+			x: -9.0d
+			y: -4.0d
+		}
+		{
+			description: [
+				"Sync your ProjectE knowledge and EMC with your friends! With this mod, you will have shared EMC and knowledge with your projecte team members!"
+				""
+				""
+				"&lMain Command&r: "
+				"&o&b/team_projecte"
+				""
+				"&lInvite players to your team&r: "
+				"&o&b/team_projecte invite"
+				""
+				"&lList team members&r: "
+				"&o&b/team_projecte members"
+				""
+				"&lKick a team member&r: "
+				"&o&b/team_projecte kick"
+				""
+				"&lLeave the current team&r: "
+				"&o&b/team_projecte leave"
+				""
+				"&lTransfer Ownership&r: "
+				"&o&b/team_projecte transfer_ownership"
+				""
+				"&lSet EMC sharing (default&r: true): "
+				"&o&b/team_projecte settings share_emc false/true"
+				""
+				"&lSet knowledge sharing (default&r: true): "
+				"&o&b/team_projecte settings share_knowledge false/true"
+			]
+			icon: "projecte:transmutation_tablet"
+			id: "1044B3FA7FC0109E"
+			rewards: [{
+				id: "27CD12B982A3C5A0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Teamwork makes the EMC work!"
+			tasks: [{
+				id: "17DA6F147A6882DD"
+				title: "Team EMC"
+				type: "checkmark"
+			}]
+			x: -10.5d
+			y: -4.0d
+		}
+	]
+	title: "&cStarting Out"
+}

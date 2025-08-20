@@ -1,0 +1,25 @@
+{
+	icon: "minecraft:chest"
+	id: "19EF8BC73AE21388"
+	loot_size: 1
+	order_index: 11
+	rewards: [{
+		item: {
+			Count: 1
+			id: "minecraft:written_book"
+			tag: {
+				author: "padviper"
+				filtered_title: "The Final Words"
+				pages: [
+					"{\"text\":\"The path varies for each of us. Whether you choose the path of the sword master or the weapon god, the arcane wizard or the lord of a kingdom,  the good loving leader or the dictator of your land – it matters not. You may earn vast riches or choose the life of a rogue. You may bask in the  \"}"
+					"{\"text\":\" glory of success or be burned in the pursuit of it.\\n\\nRemember, you are the architect of your destiny. The future rests in your hands. Do not let the watchful eyes of others hinder your dreams and capabilities. For you have always been  \"}"
+					"{\"text\":\" strong among us.\\n\\nGo, child of God, and be free from the expectations of all. Lead the life you have always desired, for you are the wielder of your fate and destiny. You are almost at the finish line.\\n\\nKnow that my heart and support will\"}"
+					"{\"text\":\"always be with you.\"}"
+				]
+				resolved: 1b
+				title: "The Final Words"
+			}
+		}
+	}]
+	title: "final_message"
+}

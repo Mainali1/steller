@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "power"
+	group: ""
+	id: "565885846569B4A7"
+	images: [
+		{
+			height: 4.0d
+			image: "kubejs:textures/quests/power.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			alpha: 75
+			height: 17.0d
+			image: "kubejs:textures/quests/splash.png"
+			order: -2
+			rotation: 0.0d
+			width: 23.0d
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			height: 5.0d
+			image: "refinedstorage:block/relay/cutouts/red"
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: "createdieselgenerators:diesel_engine"
+			id: "78C33291D2221AA7"
+			rewards: [{
+				id: "742FC6BAD90AC7F5"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 3.0d
+			subtitle: "POWER for POWER"
+			tasks: [{
+				id: "4750634D3519A239"
+				title: "How To Make Power"
+				type: "checkmark"
+			}]
+			title: "&cGetting Started With Power"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78C33291D2221AA7"]
+			id: "6586352FF046DBA9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19FE91E114FCA144"
+				table_id: 7093567213222584249L
+				type: "loot"
+			}]
+			subtitle: "Large Multiblock Reactors"
+			tasks: [{
+				id: "13A0FA42D9627057"
+				item: {
+					Count: 1
+					id: "itemfilters:mod"
+					tag: {
+						value: "biggerreactors"
+					}
+				}
+				type: "item"
+			}]
+			title: "&cBigger Reactors"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["78C33291D2221AA7"]
+			id: "18FD440EBEEBD102"
+			rewards: [{
+				id: "24EBE79CAC5D0B0A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "49BD0B9D62F7558F"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "thermal:dynamo_stirling"
+							}
+							{
+								Count: 1b
+								id: "thermal:dynamo_compression"
+							}
+							{
+								Count: 1b
+								id: "thermal:dynamo_magmatic"
+							}
+							{
+								Count: 1b
+								id: "thermal:dynamo_numismatic"
+							}
+							{
+								Count: 1b
+								id: "thermal:dynamo_lapidary"
+							}
+							{
+								Count: 1b
+								id: "thermal:dynamo_disenchantment"
+							}
+							{
+								Count: 1b
+								id: "thermal:dynamo_gourmand"
+							}
+							{
+								Count: 1b
+								id: "thermal_extra:dynamo_frost"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "&cThermal Power"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["78C33291D2221AA7"]
+			id: "76DD2EDBA1CD6C41"
+			rewards: [{
+				id: "39069CE028345560"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "'Turn' rotation into ENERGY"
+			tasks: [{
+				id: "3899911A02BACF61"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			title: "&cCreate Power?"
+			x: 0.0d
+			y: 2.5d
+		}
+	]
+	title: "&cPower"
+}

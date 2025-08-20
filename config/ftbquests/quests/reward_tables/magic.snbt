@@ -1,0 +1,39 @@
+{
+	icon: "projecte:magenta_alchemical_bag"
+	id: "2D34347C056A0516"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ count: 3, item: "ars_nouveau:wilden_horn" }
+		{ count: 3, item: "ars_nouveau:wilden_spike" }
+		{ count: 3, item: "ars_nouveau:wilden_wing" }
+		{ item: "ars_nouveau:abjuration_essence" }
+		{ item: "ars_nouveau:conjuration_essence" }
+		{ item: "ars_nouveau:air_essence" }
+		{ item: "ars_nouveau:earth_essence" }
+		{ item: "ars_nouveau:fire_essence" }
+		{ item: "ars_nouveau:manipulation_essence" }
+		{ item: "ars_nouveau:water_essence" }
+		{ item: "ars_nouveau:source_gem" }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:fortune"
+						lvl: 4s
+					}]
+				}
+			}
+		}
+		{ count: 4, item: "apotheosis:gem_dust" }
+		{ count: 3, item: "apotheosis:common_material" }
+		{ count: 3, item: "apotheosis:uncommon_material" }
+		{ count: 3, item: "apotheosis:rare_material" }
+		{ count: 3, item: "apotheosis:epic_material" }
+		{ count: 3, item: "apotheosis:mythic_material" }
+		{ count: 2, item: "apotheosis:prismatic_web" }
+	]
+	title: "Magic"
+}

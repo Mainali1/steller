@@ -1,0 +1,10 @@
+{
+  "badgeVisible": true,
+  "builtinServers": [
+    {
+      "name": "Official Server",
+      "address": "steller.modpack.gg",
+      "forced": false
+    }
+  ]
+}

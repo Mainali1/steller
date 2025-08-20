@@ -1,0 +1,30 @@
+{
+	  "Restriction Data": {
+	    "stage": "reactors", 
+	"modList": [
+	    "biggerreactors"
+
+	  ],
+	  "exceptionList": [
+	    { "item": "biggerreactors:uranium_ingot" },
+		{ "item": "biggerreactors:uranium_block" },
+		{ "item": "biggerreactors:uranium_dust" },
+		{ "item": "biggerreactors:uranium_ore" },
+		{ "item": "biggerreactors:deepslate_uranium_ore" },
+		{ "item": "biggerreactors:uranium_chunk" },
+		{ "item": "biggerreactors:raw_uranium_block" }
+	  ]
+	},
+	  "Settings": {
+	    "advancedTooltips": "NONE",
+	    "dropItemsFromInventory": true, 
+	    "dropArmorFromInventory": false, 
+	    "canPickupItems": false,
+	    "itemsPickupDelay": 15,
+	    "hideInJEI_REI": true,
+	    "canUseItems": false,
+	    "containerListWhitelist": false,
+	    "canBreakBlocks": false,
+	    "canRightClickBlocks": false
+      }
+}
