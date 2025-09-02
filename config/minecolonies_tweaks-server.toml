@@ -17,6 +17,9 @@
 	blockMiningDelay = 500
 	#Range: > 0
 	blockBuildingDelay = 15
+	#for restaurant, netherworker
+	#Range: > 0
+	menuPerLevel = 5
 
 	[jobs.builder]
 		#builder's blockMiningDelay = commonBlockingMiningDelay * buff
@@ -30,7 +33,8 @@
 		#Range: > 0
 		hittingTime = 3
 		#The delay ticks for go to work again after Citizen returned at hut
-		#This was 0 when 1.19.2
+		#This was 0 in 1.19.2
+		#MineColonies's default value is `400`
 		#Range: 0 ~ 400
 		decideDelay = 400
 
@@ -49,8 +53,10 @@
 		#Range: > 64
 		actionsDoneUntilDumping = 256
 		#whether plant seed after hoeing dirt
+		#MineColonies's default value is `false`
 		plantAfterHoe = true
 		#whether plant seed after harvest crop
+		#MineColonies's default value is `false`
 		plantAfterHarvest = true
 
 	[jobs.structure]
@@ -66,23 +72,32 @@
 		#Range: 0 ~ 100
 		kindsPerLevel = 5
 
+	[jobs.dyer]
+		#disables wool bleaching to avoid wool loop crafting. To take effect it requires using the command "/mc colony requestsystem-reset-all"
+		#MineColonies's default value is `false`
+		dyerDisableBleaching = true
+
 [citizens]
 	disableMourn = false
-	#MineColonies's default value is false
+	#MineColonies's default value is `false`
 	disableInteractionDelay = true
 
 [blocks]
 
 	[blocks.crop]
 		#Caution: if change this, all planted MineColonies crops when before are will break into item.
+		#If this is true, player be can plant crop.
+		#MineColonies's default value is `false`
 		vanillaFarmland = false
+		#MineColonies's default value is `false`
 		ignoreBiome = false
-		canPlayerPlant = false
 		canPerformBonemeal = true
 
 [monsters]
 
 	[monsters.raider]
+		#MineColonies's default value is `false`
 		disableImmunity = false
+		#MineColonies's default value is `false`
 		disableThorns = false
 

@@ -9,6 +9,11 @@
 			bone_bricks = true
 			sculk_bone_bricks = true
 
+		[types.cut_block_type.immersive_cooking]
+			glazed_tiles = true
+			checkered_tiles = true
+			glazed_checkered_tiles = true
+
 		[types.cut_block_type.ad_astra]
 			iron_plating = true
 			steel_plating = true
@@ -57,6 +62,20 @@
 			azure_seastone = true
 			azure_seastone_brick = true
 			polished_azure_seastone = true
+
+		[types.cut_block_type.tconstruct]
+			nahuatl = true
+			blazewood = true
+			greenheart_planks = true
+			skyroot_planks = true
+			bloodshroom_planks = true
+			enderbark_planks = true
+			seared_stone = true
+			seared_cobble = true
+			seared_paver = true
+			seared_bricks = true
+			scorched_bricks = true
+			scorched_road = true
 
 		[types.cut_block_type.stalwart_dungeons]
 			soul_bricks = true
@@ -317,40 +336,12 @@
 			small_veridium_brick = true
 
 		[types.cut_block_type.createdeco]
-			scarlet_brick = true
-			short_scarlet_brick = true
-			tiled_scarlet_brick = true
-			long_scarlet_brick = true
-			corner_scarlet_brick = true
-			cracked_scarlet_brick = true
-			mossy_scarlet_brick = true
 			short_red_brick = true
 			tiled_red_brick = true
 			long_red_brick = true
 			corner_red_brick = true
 			cracked_red_brick = true
 			mossy_red_brick = true
-			pearl_brick = true
-			short_pearl_brick = true
-			tiled_pearl_brick = true
-			long_pearl_brick = true
-			corner_pearl_brick = true
-			cracked_pearl_brick = true
-			mossy_pearl_brick = true
-			dean_brick = true
-			short_dean_brick = true
-			tiled_dean_brick = true
-			long_dean_brick = true
-			corner_dean_brick = true
-			cracked_dean_brick = true
-			mossy_dean_brick = true
-			verdant_brick = true
-			short_verdant_brick = true
-			tiled_verdant_brick = true
-			long_verdant_brick = true
-			corner_verdant_brick = true
-			cracked_verdant_brick = true
-			mossy_verdant_brick = true
 			umber_brick = true
 			short_umber_brick = true
 			tiled_umber_brick = true
@@ -358,13 +349,27 @@
 			corner_umber_brick = true
 			cracked_umber_brick = true
 			mossy_umber_brick = true
-			blue_brick = true
-			short_blue_brick = true
-			tiled_blue_brick = true
-			long_blue_brick = true
-			corner_blue_brick = true
-			cracked_blue_brick = true
-			mossy_blue_brick = true
+			verdant_brick = true
+			short_verdant_brick = true
+			tiled_verdant_brick = true
+			long_verdant_brick = true
+			corner_verdant_brick = true
+			cracked_verdant_brick = true
+			mossy_verdant_brick = true
+			dean_brick = true
+			short_dean_brick = true
+			tiled_dean_brick = true
+			long_dean_brick = true
+			corner_dean_brick = true
+			cracked_dean_brick = true
+			mossy_dean_brick = true
+			pearl_brick = true
+			short_pearl_brick = true
+			tiled_pearl_brick = true
+			long_pearl_brick = true
+			corner_pearl_brick = true
+			cracked_pearl_brick = true
+			mossy_pearl_brick = true
 			dusk_brick = true
 			short_dusk_brick = true
 			tiled_dusk_brick = true
@@ -372,6 +377,27 @@
 			corner_dusk_brick = true
 			cracked_dusk_brick = true
 			mossy_dusk_brick = true
+			scarlet_brick = true
+			short_scarlet_brick = true
+			tiled_scarlet_brick = true
+			long_scarlet_brick = true
+			corner_scarlet_brick = true
+			cracked_scarlet_brick = true
+			mossy_scarlet_brick = true
+			blue_brick = true
+			short_blue_brick = true
+			tiled_blue_brick = true
+			long_blue_brick = true
+			corner_blue_brick = true
+			cracked_blue_brick = true
+			mossy_blue_brick = true
+
+		[types.cut_block_type.create_confectionery]
+			chocolate_bricks = true
+			black_chocolate_bricks = true
+			white_chocolate_bricks = true
+			ruby_chocolate_brick = true
+			caramel_bricks = true
 
 		[types.cut_block_type.tfmg]
 			slag_bricks = true
@@ -520,25 +546,6 @@
 			glow_jam_cookie_tile = true
 			source_berry_cookie_tile = true
 
-		[types.cut_block_type.immersive_cooking]
-			glazed_tiles = true
-			checkered_tiles = true
-			glazed_checkered_tiles = true
-
-		[types.cut_block_type.tconstruct]
-			nahuatl = true
-			blazewood = true
-			greenheart_planks = true
-			skyroot_planks = true
-			bloodshroom_planks = true
-			enderbark_planks = true
-			seared_stone = true
-			seared_cobble = true
-			seared_paver = true
-			seared_bricks = true
-			scorched_bricks = true
-			scorched_road = true
-
 	[types.wood_type]
 
 		[types.wood_type.deeperdarker]
@@ -594,6 +601,12 @@
 		[types.wood_type.cataclysm]
 			chorus = true
 
+		[types.wood_type.tconstruct]
+			greenheart = true
+			skyroot = true
+			bloodshroom = true
+			enderbark = true
+
 		[types.wood_type.biomesoplenty]
 			fir = true
 			pine = true
@@ -635,12 +648,6 @@
 		[types.wood_type.alexscaves]
 			pewen = true
 			thornwood = true
-
-		[types.wood_type.tconstruct]
-			greenheart = true
-			skyroot = true
-			bloodshroom = true
-			enderbark = true
 
 	[types.cake]
 
@@ -734,6 +741,11 @@
 			red_spruce = true
 			white_flower_spruce = true
 
+		[types.leaves_type.tconstruct]
+			earth_slime = true
+			sky_slime = true
+			ender_slime = true
+
 		[types.leaves_type.biomesoplenty]
 			null = true
 			origin = true
@@ -805,11 +817,6 @@
 			orange_blossom = true
 			yellow_blossom = true
 			red_blossom = true
-
-		[types.leaves_type.tconstruct]
-			earth_slime = true
-			sky_slime = true
-			ender_slime = true
 
 #Disables specific entries
 [entries]
@@ -1056,6 +1063,21 @@
 		[entries.wood_type.create]
 			window_pane = true
 			window = true
+
+		[entries.wood_type.beautify]
+			picture_frame = true
+			blinds = true
+			trellis = true
+
+		[entries.wood_type.storagedelight]
+			glass_cabinet = true
+			drawer_with_books = true
+			drawer = true
+			small_drawers = true
+			single_door_cabinet = true
+			cabinet_with_glass_doors = true
+			bookshelf_with_door = true
+			drawer_with_door = true
 
 	[entries.leaves_type]
 

@@ -12,15 +12,10 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'oceansdelight:seagrass_salad' });
     event.remove({ output: 'oceansdelight:stuffed_cod' });
     event.remove({ output: 'quarkdelight:crab_bars' });
-    event.remove({ output: 'minecraft:cookie' });
     event.remove({ output: 'endersdelight:uncanny_cookies' });
     event.remove({ output: 'farmersdelight:sweet_berry_cookie' });
     event.remove({ output: 'farmersdelight:honey_cookie' });
     event.remove({ output: 'nethersdelight:nether_skewer' });
-    event.remove({ output: 'minecraft:mushroom_stew' });
-    event.remove({ output: 'minecraft:beetroot_soup' });
-    event.remove({ output: 'minecraft:rabbit_stew' });
-    event.remove({ output: 'delightful:salmonberry_ice_cream' });
     event.remove({ output: 'delightful:matcha_ice_cream' });
     event.remove({ output: 'delightful:honey_glazed_walnut' });
     event.remove({ output: 'delightful:crab_rangoon' });
@@ -103,9 +98,6 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'endersdelight:strange_eclair' });
     event.remove({ output: 'endersdelight:twisted_cereal_wood' });
     event.remove({ output: 'endersdelight:twisted_cereal' });
-    event.remove({ output: 'minecraft:grindstone' });
-    event.remove({ output: 'minecraft:composter' });
-    event.remove({ output: 'minecraft:smoker' });
     event.remove({ output: 'villagertools:lure' });
     event.remove({ output: 'villagertools:gears' });
     event.remove({ output: 'villagertools:bribe' });

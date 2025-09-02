@@ -462,6 +462,17 @@
         "value": 2048
       }
     },
+    "tconstruct:generic.safe_fall_distance": {
+      "enabled": false,
+      "min": {
+        "default": -10,
+        "value": -10
+      },
+      "max": {
+        "default": 100,
+        "value": 100
+      }
+    },
     "spell_power:haste": {
       "enabled": false,
       "min": {
@@ -482,17 +493,6 @@
       "max": {
         "default": 2048,
         "value": 2048
-      }
-    },
-    "tconstruct:generic.safe_fall_distance": {
-      "enabled": false,
-      "min": {
-        "default": -10,
-        "value": -10
-      },
-      "max": {
-        "default": 100,
-        "value": 100
       }
     },
     "cold_sweat:world_temperature": {
@@ -1023,17 +1023,6 @@
         "value": 25
       }
     },
-    "spell_power:resistance.generic": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 100,
-        "value": 100
-      }
-    },
     "legendarysurvivaloverhaul:heating_temperature": {
       "enabled": false,
       "min": {
@@ -1043,6 +1032,17 @@
       "max": {
         "default": 10000,
         "value": 10000
+      }
+    },
+    "spell_power:resistance.generic": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 100,
+        "value": 100
       }
     },
     "legendarysurvivaloverhaul:feet_resistance": {

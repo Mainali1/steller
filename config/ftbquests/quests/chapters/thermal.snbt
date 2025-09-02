@@ -24,7 +24,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p usefull_machine true true"
+					command: "/decstages add @p usefull_machine true"
 					elevate_perms: true
 					id: "63C17FF97A01DBA0"
 					silent: true
@@ -242,7 +242,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p power_machine true true"
+					command: "/decstages add @p power_machine true"
 					elevate_perms: true
 					id: "38F72434BAA08797"
 					silent: true
@@ -386,7 +386,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p production_machines true true"
+					command: "/decstages add @p production_machines true"
 					elevate_perms: true
 					id: "499996EAA5FB6537"
 					silent: true
@@ -662,7 +662,7 @@
 				}
 				{
 					auto: "invisible"
-					command: "/astages add @p storage true true"
+					command: "/decstages add @p storage true"
 					elevate_perms: true
 					id: "6AAAFF168D6C24E2"
 					silent: true
@@ -743,7 +743,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p transportation_machines true true"
+					command: "/decstages add @p transportation_machines true"
 					elevate_perms: true
 					id: "719E88E91668930A"
 					silent: true
@@ -813,7 +813,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p useful_tools true true"
+					command: "/decstages add @p useful_tools true"
 					elevate_perms: true
 					id: "15EE8635A8F24530"
 					silent: true
@@ -1085,7 +1085,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p power_mining true true"
+					command: "/decstages add @p power_mining true"
 					elevate_perms: true
 					id: "28D5A7381E66159A"
 					silent: true
@@ -1299,7 +1299,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p thermal_armor true true"
+					command: "/decstages add @p thermal_armor true"
 					elevate_perms: true
 					id: "744A3E61C522670B"
 					silent: true

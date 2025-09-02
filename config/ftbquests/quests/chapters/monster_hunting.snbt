@@ -31,6 +31,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "71568E46FD855C16"
 					title: "200k"
@@ -61,6 +62,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "4297FBDA9B3C1F8F"
 					title: "190k"
@@ -91,6 +93,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "39865E0B7AC6496D"
 					title: "150k"
@@ -120,6 +123,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "5E765DF2B498546B"
 					title: "150k"
@@ -155,7 +159,7 @@
 					type: "command"
 				}
 				{
-					auto: "enabled"
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "496E76C30500A501"
 					title: "170k"
@@ -191,6 +195,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "66B6CFA843448F0F"
 					title: "150k"
@@ -221,6 +226,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "3302901DDB348A84"
 					title: "150k"
@@ -251,6 +257,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "230207E59A253DF9"
 					title: "220k"
@@ -287,6 +294,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "686533BFA35ACC6D"
 					title: "210k"
@@ -330,6 +338,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "361F3010105B16A8"
 					title: "150k"
@@ -365,6 +374,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "2D7EA6C66C3C7B20"
 					title: "200k"
@@ -394,6 +404,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "7B8448CCE7489EE0"
 					title: "200k"
@@ -424,6 +435,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "417CBEBD70B83A79"
 					title: "180k"
@@ -453,6 +465,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "486E6773665EBAEA"
 					title: "130k"
@@ -475,13 +488,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 150000"
+					command: "/projecte emc add @p 150000"
 					elevate_perms: true
 					id: "3E40EAE2FF67B9FB"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "4E910035943FBBCB"
 					title: "150k"
@@ -504,13 +518,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 280000"
+					command: "/projecte emc add @p 280000"
 					elevate_perms: true
 					id: "22309B17E5854574"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "7108D498C77921AF"
 					title: "280k"
@@ -539,13 +554,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 200000"
+					command: "/projecte emc add @p 20000"
 					elevate_perms: true
 					id: "15A1282270C9CA08"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "2B9A5463C85E24AD"
 					title: "200k"
@@ -574,13 +590,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 210000"
+					command: "/projecte emc add @p 210000"
 					elevate_perms: true
 					id: "4FF41A8ED06F34F1"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "42B98C97BADCC513"
 					title: "210k"
@@ -610,6 +627,7 @@
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "2A8BDA7C900FCBDD"
 					title: "230k"
@@ -632,13 +650,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 120000"
+					command: "/projecte emc add @p 120000"
 					elevate_perms: true
 					id: "07E3B96AB4989552"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "34AEE3FCFCF8F060"
 					title: "120k"
@@ -661,13 +680,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 150000"
+					command: "/projecte emc add @p 150000"
 					elevate_perms: true
 					id: "539B527D0237EC6F"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "51776234C6469F6E"
 					title: "150k"
@@ -690,13 +710,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 190000"
+					command: "/projecte emc add @p 190000"
 					elevate_perms: true
 					id: "22A7A8A8EE2A287D"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "1EA37CC21116D50C"
 					title: "190k"
@@ -719,13 +740,14 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/projecte emc add @s 180000"
+					command: "/projecte emc add @p 180000"
 					elevate_perms: true
 					id: "7A8BB38FAF843D4E"
 					silent: true
 					type: "command"
 				}
 				{
+					auto: "no_toast"
 					icon: "createdeco:brass_coinstack"
 					id: "4F55AB26DC614E01"
 					title: "180k"

@@ -539,7 +539,7 @@
 			rewards: [
 				{
 					auto: "invisible"
-					command: "/astages add @p magic true true"
+					command: "/decstages add @s magic true"
 					console: true
 					elevate_perms: true
 					id: "052ABC2E2AC5725A"

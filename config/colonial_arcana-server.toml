@@ -1,0 +1,141 @@
+
+[raider_drops]
+	#所有首领级入侵者掉落概率
+	#Range: 0.0 ~ 1.0
+	chiefRaiderArcaneFragmentChance = 0.5
+	#所有非首领级入侵者掉落概率
+	#Range: 0.0 ~ 1.0
+	regularRaiderArcaneFragmentChance = 0.03
+
+[vanilla_mob_drops]
+	#凋零骷髅掉落殖民地奥术碎片的概率 (0.0 到 1.0 之间)
+	#Range: 0.0 ~ 1.0
+	witherSkeletonArcaneFragmentChance = 0.02
+	#末影人掉落殖民地奥术碎片的概率
+	#Range: 0.0 ~ 1.0
+	endermanArcaneFragmentChance = 0.04
+	#凋零掉落殖民地奥术碎片的概率 (设置为1.0即为必定掉落)
+	#Range: 0.0 ~ 1.0
+	witherArcaneFragmentChance = 1.0
+
+[shipwreck_chest_loot]
+	#沉船箱子中1个奥术碎片的掉落概率 (低危险)
+	#Range: 0.0 ~ 1.0
+	shipwreck_arcane_fragment_1 = 0.55
+	#沉船箱子中2个奥术碎片的掉落概率 (低危险)
+	#Range: 0.0 ~ 1.0
+	shipwreck_arcane_fragment_2 = 0.4
+	#沉船箱子中3个奥术碎片的掉落概率 (低危险)
+	#Range: 0.0 ~ 1.0
+	shipwreck_arcane_fragment_3 = 0.05
+	#沉船箱子中奥术晶体的掉落概率 (低危险)
+	#Range: 0.0 ~ 1.0
+	shipwreck_arcane_shard = 0.05
+
+[desert_pyramid_chest_loot]
+	#沙漠神殿箱子中0个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	desert_pyramid_arcane_fragment_0 = 0.15
+	#沙漠神殿箱子中1个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	desert_pyramid_arcane_fragment_1 = 0.65
+	#沙漠神殿箱子中2个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	desert_pyramid_arcane_fragment_2 = 0.2
+	#沙漠神殿箱子中奥术晶体的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	desert_pyramid_arcane_shard = 0.12
+
+[jungle_temple_chest_loot]
+	#丛林神庙箱子中0个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	jungle_temple_arcane_fragment_0 = 0.15
+	#丛林神庙箱子中1个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	jungle_temple_arcane_fragment_1 = 0.65
+	#丛林神庙箱子中2个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	jungle_temple_arcane_fragment_2 = 0.2
+	#丛林神庙箱子中奥术晶体的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	jungle_temple_arcane_shard = 0.12
+
+[pillager_outpost_chest_loot]
+	#掠夺者前哨站箱子中0个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	pillager_outpost_arcane_fragment_0 = 0.2
+	#掠夺者前哨站箱子中1个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	pillager_outpost_arcane_fragment_1 = 0.6
+	#掠夺者前哨站箱子中2个奥术碎片的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	pillager_outpost_arcane_fragment_2 = 0.2
+	#掠夺者前哨站箱子中1个奥术晶体的掉落概率 (中危险)
+	#Range: 0.0 ~ 1.0
+	pillager_outpost_arcane_shard = 0.125
+
+[bastion_treasure_chest_loot]
+	#堡垒遗迹箱子中1个奥术碎片的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	bastion_treasure_arcane_fragment_1 = 0.1
+	#堡垒遗迹箱子中2个奥术碎片的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	bastion_treasure_arcane_fragment_2 = 0.4
+	#堡垒遗迹箱子中3个奥术碎片的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	bastion_treasure_arcane_fragment_3 = 0.5
+	#堡垒遗迹箱子中1个奥术晶体的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	bastion_treasure_arcane_shard_1 = 0.38
+	#堡垒遗迹箱子中2个奥术晶体的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	bastion_treasure_arcane_shard_2 = 0.05
+
+[ancient_city_chest_loot]
+	#古城箱子中1个奥术碎片的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	ancient_city_arcane_fragment_1 = 0.1
+	#古城箱子中2个奥术碎片的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	ancient_city_arcane_fragment_2 = 0.6
+	#古城箱子中3个奥术碎片的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	ancient_city_arcane_fragment_3 = 0.3
+	#古城箱子中1个奥术晶体的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	ancient_city_arcane_shard_1 = 0.55
+	#古城箱子中2个奥术晶体的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	ancient_city_arcane_shard_2 = 0.03
+
+[woodland_mansion_chest_loot]
+	#林地府邸箱子中1个奥术碎片的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	woodland_mansion_arcane_fragment_1 = 0.5
+	#林地府邸箱子中2个奥术碎片的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	woodland_mansion_arcane_fragment_2 = 0.4
+	#林地府邸箱子中3个奥术碎片的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	woodland_mansion_arcane_fragment_3 = 0.1
+	#林地府邸箱子中奥术晶体的掉落概率 (高危险)
+	#Range: 0.0 ~ 1.0
+	woodland_mansion_shard = 0.3
+
+[end_city_chest_loot]
+	#末地城箱子中4个奥术碎片的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	end_city_arcane_fragment_4 = 0.3
+	#末地城箱子中5个奥术碎片的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	end_city_arcane_fragment_5 = 0.4
+	#末地城箱子中6个奥术碎片的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	end_city_arcane_fragment_6 = 0.3
+	#末地城箱子中1个奥术晶体的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	end_city_arcane_shard_1 = 0.725
+	#末地城箱子中2个奥术晶体的掉落概率 (最高危险)
+	#Range: 0.0 ~ 1.0
+	end_city_arcane_shard_2 = 0.15
+

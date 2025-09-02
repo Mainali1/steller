@@ -647,6 +647,10 @@
     {
       "item": "create:crushed_raw_zinc",
       "emc": 0
+    },
+    {
+      "item": "projecte:transmutation_tablet",
+      "emc": 5069092
     }
   ]
 }

@@ -89,20 +89,20 @@
     "modId": "almanac",
     "version": "1.0.2"
   },
-  "almostunified-forge-1.20.1-0.10.0.jar": {
-    "jarName": "almostunified-forge-1.20.1-0.10.0.jar",
+  "almostunified-forge-1.20.1-0.10.1.jar": {
+    "jarName": "almostunified-forge-1.20.1-0.10.1.jar",
     "modId": "almostunified",
-    "version": "1.20.1-0.10.0"
+    "version": "1.20.1-0.10.1"
   },
   "alternate_current-mc1.20-1.7.0.jar": {
     "jarName": "alternate_current-mc1.20-1.7.0.jar",
     "modId": "alternate_current",
     "version": "1.7.0"
   },
-  "amendments-1.20-2.2.0.jar": {
-    "jarName": "amendments-1.20-2.2.0.jar",
+  "amendments-1.20-2.2.1.jar": {
+    "jarName": "amendments-1.20-2.2.1.jar",
     "modId": "amendments",
-    "version": "1.20-2.2.0"
+    "version": "1.20-2.2.1"
   },
   "Apotheosis-1.20.1-7.4.8.jar": {
     "jarName": "Apotheosis-1.20.1-7.4.8.jar",
@@ -193,6 +193,11 @@
     "jarName": "bclib-3.0.14.jar",
     "modId": "bclib",
     "version": "3.0.14"
+  },
+  "beautify-2.0.2.jar": {
+    "jarName": "beautify-2.0.2.jar",
+    "modId": "beautify",
+    "version": "2.0.2"
   },
   "better-end-4.0.11.jar": {
     "jarName": "better-end-4.0.11.jar",
@@ -324,15 +329,25 @@
     "modId": "create_quark_runes",
     "version": "1.0.0"
   },
-  "Byzantine-1.21.1-35.1.jar": {
-    "jarName": "Byzantine-1.21.1-35.1.jar",
+  "Byzantine-1.21.1-36.jar": {
+    "jarName": "Byzantine-1.21.1-36.jar",
     "modId": "byzantine",
-    "version": "35.1"
+    "version": "36"
+  },
+  "c4p-1.0.0.jar": {
+    "jarName": "c4p-1.0.0.jar",
+    "modId": "c4p",
+    "version": "1.0.0"
   },
   "cataclysmiccombat-1.4.1-1.20.1.jar": {
     "jarName": "cataclysmiccombat-1.4.1-1.20.1.jar",
     "modId": "cataclysmiccombat",
     "version": "1.4"
+  },
+  "cc-tweaked-1.20.1-forge-1.113.1.jar": {
+    "jarName": "cc-tweaked-1.20.1-forge-1.113.1.jar",
+    "modId": "computercraft",
+    "version": "1.113.1"
   },
   "CerbonsAPI-Forge-1.20.1-1.1.0.jar": {
     "jarName": "CerbonsAPI-Forge-1.20.1-1.1.0.jar",
@@ -398,6 +413,16 @@
     "jarName": "collective-1.20.1-8.3.jar",
     "modId": "collective",
     "version": "8.3"
+  },
+  "colonial_arcana-0.2.2.1.jar": {
+    "jarName": "colonial_arcana-0.2.2.1.jar",
+    "modId": "colonial_arcana",
+    "version": "0.2.2.1"
+  },
+  "Colony4ComputerCraft-1.20.1-2.6.5.jar": {
+    "jarName": "Colony4ComputerCraft-1.20.1-2.6.5.jar",
+    "modId": "colony4cc",
+    "version": "2.6.5"
   },
   "colony_curios-1.0.0.jar": {
     "jarName": "colony_curios-1.0.0.jar",
@@ -477,6 +502,11 @@
     "modId": "create",
     "version": "6.0.6"
   },
+  "create-confectionery1.20.1_v1.1.0.jar": {
+    "jarName": "create-confectionery1.20.1_v1.1.0.jar",
+    "modId": "create_confectionery",
+    "version": "1.1.0"
+  },
   "Create-Numismatic Bounties-universal.jar": {
     "jarName": "Create-Numismatic Bounties-universal.jar",
     "modId": "create_numismatic_bounties",
@@ -497,10 +527,15 @@
     "modId": "create_ad_astra_recipes",
     "version": "1.0.0"
   },
-  "create_alexscaves_compat-1.4.3.jar": {
-    "jarName": "create_alexscaves_compat-1.4.3.jar",
+  "create_alexscaves_compat-1.5.0.jar": {
+    "jarName": "create_alexscaves_compat-1.5.0.jar",
     "modId": "create_alexscaves_compat",
-    "version": "1.4.3"
+    "version": "1.5.0"
+  },
+  "create_central_kitchen-1.20.1-for-create-6.0.4-1.4.1.jar": {
+    "jarName": "create_central_kitchen-1.20.1-for-create-6.0.4-1.4.1.jar",
+    "modId": "create_central_kitchen",
+    "version": "1.4.1"
   },
   "create_compatible_storage-2.3.1.jar": {
     "jarName": "create_compatible_storage-2.3.1.jar",
@@ -592,10 +627,10 @@
     "modId": "create_nj",
     "version": "1.1.6"
   },
-  "create_structures_arise-161.34.33-forge-1.20.1.jar": {
-    "jarName": "create_structures_arise-161.34.33-forge-1.20.1.jar",
+  "create_structures_arise-162.35.34-forge-1.20.1.jar": {
+    "jarName": "create_structures_arise-162.35.34-forge-1.20.1.jar",
     "modId": "create_structures_arise",
-    "version": "161.34.33"
+    "version": "162.35.34"
   },
   "create_thermal-1.0.0-forge-1.20.1.jar": {
     "jarName": "create_thermal-1.0.0-forge-1.20.1.jar",
@@ -637,10 +672,10 @@
     "modId": "createdeco",
     "version": "2.0.3-1.20.1-forge"
   },
-  "createdieselgenerators-1.20.1-1.3.4.jar": {
-    "jarName": "createdieselgenerators-1.20.1-1.3.4.jar",
+  "createdieselgenerators-1.20.1-1.3.5.jar": {
+    "jarName": "createdieselgenerators-1.20.1-1.3.5.jar",
     "modId": "createdieselgenerators",
-    "version": "1.20.1-1.3.4"
+    "version": "1.20.1-1.3.5"
   },
   "createnewbeg-0.1.0-1.20.1-c6.jar": {
     "jarName": "createnewbeg-0.1.0-1.20.1-c6.jar",
@@ -697,6 +732,11 @@
     "modId": "curiouslanterns",
     "version": "1.20.1-1.3.3"
   },
+  "deco_storage-3.3608-forge-1.20.1.jar": {
+    "jarName": "deco_storage-3.3608-forge-1.20.1.jar",
+    "modId": "deco_storage",
+    "version": "3.3608-forge-1.20.1"
+  },
   "decoration-delight-1.20.1.jar": {
     "jarName": "decoration-delight-1.20.1.jar",
     "modId": "decoration_delight",
@@ -706,6 +746,11 @@
     "jarName": "decorative_blocks-forge-1.20.1-4.1.3.jar",
     "modId": "decorative_blocks",
     "version": "4.1.3"
+  },
+  "decorative_core-1.0508-forge-1.20.1.jar": {
+    "jarName": "decorative_core-1.0508-forge-1.20.1.jar",
+    "modId": "decorative_core",
+    "version": "1.0508-forge-1.20.1"
   },
   "decursio_stages-1.20.1-0.1.0b.jar": {
     "jarName": "decursio_stages-1.20.1-0.1.0b.jar",
@@ -742,10 +787,10 @@
     "modId": "doespotatotick",
     "version": "1.20.1-5.0.0"
   },
-  "domum_ornamentum-1.20.1-1.0.290-snapshot-universal.jar": {
-    "jarName": "domum_ornamentum-1.20.1-1.0.290-snapshot-universal.jar",
+  "domum_ornamentum-1.20.1-1.0.291-snapshot-universal.jar": {
+    "jarName": "domum_ornamentum-1.20.1-1.0.291-snapshot-universal.jar",
     "modId": "domum_ornamentum",
-    "version": "1.20.1-1.0.290-snapshot"
+    "version": "1.20.1-1.0.291-snapshot"
   },
   "DrawersTooltip-1.20.1-forge-8.0.0.jar": {
     "jarName": "DrawersTooltip-1.20.1-forge-8.0.0.jar",
@@ -836,10 +881,10 @@
     "modId": "etstlib",
     "version": "3.0.0-beta.10"
   },
-  "everycomp-1.20-2.8.12-forge.jar": {
-    "jarName": "everycomp-1.20-2.8.12-forge.jar",
+  "everycomp-1.20-2.8.13-forge.jar": {
+    "jarName": "everycomp-1.20-2.8.13-forge.jar",
     "modId": "everycomp",
-    "version": "1.20-2.8.12"
+    "version": "1.20-2.8.13"
   },
   "extra_compat-1.5.25.jar": {
     "jarName": "extra_compat-1.5.25.jar",
@@ -851,10 +896,10 @@
     "modId": "extralib",
     "version": "1.7.2"
   },
-  "ExtraQuests-1.5.3-1.20.1-Forge.jar": {
-    "jarName": "ExtraQuests-1.5.3-1.20.1-Forge.jar",
+  "ExtraQuests-1.5.4-1.20.1-Forge.jar": {
+    "jarName": "ExtraQuests-1.5.4-1.20.1-Forge.jar",
     "modId": "extraquests",
-    "version": "1.5.3"
+    "version": "1.5.4"
   },
   "fabric-api-0.92.2+1.11.12+1.20.1.jar": {
     "jarName": "fabric-api-0.92.2+1.11.12+1.20.1.jar",
@@ -866,10 +911,10 @@
     "modId": "fabric-language-kotlin",
     "version": "1.13.0+kotlin.2.1.0"
   },
-  "fancymenu_forge_3.6.4_MC_1.20.1.jar": {
-    "jarName": "fancymenu_forge_3.6.4_MC_1.20.1.jar",
+  "fancymenu_forge_3.7.0_MC_1.20.1.jar": {
+    "jarName": "fancymenu_forge_3.7.0_MC_1.20.1.jar",
     "modId": "fancymenu",
-    "version": "3.6.4"
+    "version": "3.7.0"
   },
   "fantasyfurniture-1.20.1-9.0.0.jar": {
     "jarName": "fantasyfurniture-1.20.1-9.0.0.jar",
@@ -881,10 +926,10 @@
     "modId": "fcquark",
     "version": "1.0.0"
   },
-  "FarmersDelight-1.20.1-1.2.8.jar": {
-    "jarName": "FarmersDelight-1.20.1-1.2.8.jar",
+  "FarmersDelight-1.20.1-1.2.9.jar": {
+    "jarName": "FarmersDelight-1.20.1-1.2.9.jar",
     "modId": "farmersdelight",
-    "version": "1.20.1-1.2.8"
+    "version": "1.20.1-1.2.9"
   },
   "FarmersStructures-1.0.3-1.20.jar": {
     "jarName": "FarmersStructures-1.0.3-1.20.jar",
@@ -956,6 +1001,11 @@
     "modId": "fluxnetworks",
     "version": "7.2.1.15"
   },
+  "fncct-1.20.1-1.0.0.jar": {
+    "jarName": "fncct-1.20.1-1.0.0.jar",
+    "modId": "fncct",
+    "version": "1.20.1-1.0.0"
+  },
   "ForgeEndertech-1.20.1-11.1.8.0-build.1486.jar": {
     "jarName": "ForgeEndertech-1.20.1-11.1.8.0-build.1486.jar",
     "modId": "forgeendertech",
@@ -991,10 +1041,10 @@
     "modId": "ftbessentials",
     "version": "2001.2.3"
   },
-  "ftb-library-forge-2001.2.9.jar": {
-    "jarName": "ftb-library-forge-2001.2.9.jar",
+  "ftb-library-forge-2001.2.10.jar": {
+    "jarName": "ftb-library-forge-2001.2.10.jar",
     "modId": "ftblibrary",
-    "version": "2001.2.9"
+    "version": "2001.2.10"
   },
   "ftb-quests-forge-2001.4.14.jar": {
     "jarName": "ftb-quests-forge-2001.4.14.jar",
@@ -1006,10 +1056,10 @@
     "modId": "ftbteams",
     "version": "2001.3.1"
   },
-  "ftb-ultimine-forge-2001.1.6.jar": {
-    "jarName": "ftb-ultimine-forge-2001.1.6.jar",
+  "ftb-ultimine-forge-2001.1.7.jar": {
+    "jarName": "ftb-ultimine-forge-2001.1.7.jar",
     "modId": "ftbultimine",
-    "version": "2001.1.6"
+    "version": "2001.1.7"
   },
   "ftb-xmod-compat-forge-2.1.3.jar": {
     "jarName": "ftb-xmod-compat-forge-2.1.3.jar",
@@ -1312,10 +1362,10 @@
     "modId": "leavesbegone",
     "version": "8.0.0"
   },
-  "legendarysurvivaloverhaul-1.20.1-2.3.20.3.jar": {
-    "jarName": "legendarysurvivaloverhaul-1.20.1-2.3.20.3.jar",
+  "legendarysurvivaloverhaul-1.20.1-2.3.21.jar": {
+    "jarName": "legendarysurvivaloverhaul-1.20.1-2.3.21.jar",
     "modId": "legendarysurvivaloverhaul",
-    "version": "1.20.1-2.3.20.3"
+    "version": "1.20.1-2.3.21"
   },
   "LegendaryTooltips-1.20.1-forge-1.4.5.jar": {
     "jarName": "LegendaryTooltips-1.20.1-forge-1.4.5.jar",
@@ -1462,10 +1512,10 @@
     "modId": "lootjs",
     "version": "1.20.1-2.13.0"
   },
-  "lootr-forge-1.20-0.7.35.91.jar": {
-    "jarName": "lootr-forge-1.20-0.7.35.91.jar",
+  "lootr-forge-1.20-0.7.35.92.jar": {
+    "jarName": "lootr-forge-1.20-0.7.35.92.jar",
     "modId": "lootr",
-    "version": "0.7.35.91"
+    "version": "0.7.35.92"
   },
   "Lychee-1.20.1-Forge-5.1.19.jar": {
     "jarName": "Lychee-1.20.1-Forge-5.1.19.jar",
@@ -1492,40 +1542,40 @@
     "modId": "memorysweep",
     "version": "2.0.3"
   },
-  "minecolonies-1.20.1-1.1.960.jar": {
-    "jarName": "minecolonies-1.20.1-1.1.960.jar",
+  "minecolonies-1.20.1-1.1.1026-snapshot.jar": {
+    "jarName": "minecolonies-1.20.1-1.1.1026-snapshot.jar",
     "modId": "minecolonies",
-    "version": "1.20.1-1.1.960"
+    "version": "1.20.1-1.1.1026-snapshot"
   },
-  "MineColonies_Compatibility-1.20.1-2.78.jar": {
-    "jarName": "MineColonies_Compatibility-1.20.1-2.78.jar",
+  "MineColonies_Compatibility-1.20.1-2.85.jar": {
+    "jarName": "MineColonies_Compatibility-1.20.1-2.85.jar",
     "modId": "minecolonies_compatibility",
-    "version": "2.78"
+    "version": "2.85"
   },
-  "MineColonies_LetsDo-1.20.1-1.11.jar": {
-    "jarName": "MineColonies_LetsDo-1.20.1-1.11.jar",
+  "MineColonies_LetsDo-1.20.1-1.13.jar": {
+    "jarName": "MineColonies_LetsDo-1.20.1-1.13.jar",
     "modId": "minecolonies_letsdo",
-    "version": "1.11"
+    "version": "1.13"
   },
-  "MineColonies_Tweaks-1.20.1-2.69-all.jar": {
-    "jarName": "MineColonies_Tweaks-1.20.1-2.69-all.jar",
+  "MineColonies_SoLCarrot-1.20.1-1.2.jar": {
+    "jarName": "MineColonies_SoLCarrot-1.20.1-1.2.jar",
+    "modId": "minecolonies_solcarrot",
+    "version": "1.2"
+  },
+  "MineColonies_Tweaks-1.20.1-2.75-all.jar": {
+    "jarName": "MineColonies_Tweaks-1.20.1-2.75-all.jar",
     "modId": "minecolonies_tweaks",
-    "version": "2.69"
-  },
-  "minecolonytax-2.3.0.jar": {
-    "jarName": "minecolonytax-2.3.0.jar",
-    "modId": "minecolonytax",
-    "version": "2.2"
+    "version": "2.75"
   },
   "miners_delight-1.20.1-1.2.3.jar": {
     "jarName": "miners_delight-1.20.1-1.2.3.jar",
     "modId": "miners_delight",
     "version": "1.20.1-1.2.3"
   },
-  "mob-ai-tweaks-1.8.2-1.20.1.jar": {
-    "jarName": "mob-ai-tweaks-1.8.2-1.20.1.jar",
+  "mob-ai-tweaks-1.8.3-1.20.1.jar": {
+    "jarName": "mob-ai-tweaks-1.8.3-1.20.1.jar",
     "modId": "mob-ai-tweaks",
-    "version": "1.8.2"
+    "version": "1.8.3"
   },
   "mob_grinding_utils-1.20.1-1.1.0.jar": {
     "jarName": "mob_grinding_utils-1.20.1-1.1.0.jar",
@@ -1697,11 +1747,6 @@
     "modId": "pipez",
     "version": "1.20.1-1.2.21"
   },
-  "Placeables 1.9.2.jar": {
-    "jarName": "Placeables 1.9.2.jar",
-    "modId": "placeablesmod",
-    "version": "1.9.2"
-  },
   "Placebo-1.20.1-8.6.3.jar": {
     "jarName": "Placebo-1.20.1-8.6.3.jar",
     "modId": "placebo",
@@ -1731,11 +1776,6 @@
     "jarName": "Prism-1.20.1-forge-1.0.5.jar",
     "modId": "prism",
     "version": "1.0.5"
-  },
-  "probejs-6.0.1-forge.jar": {
-    "jarName": "probejs-6.0.1-forge.jar",
-    "modId": "probejs",
-    "version": "6.0.1"
   },
   "ProjectE-1.20.1-PE1.0.1.jar": {
     "jarName": "ProjectE-1.20.1-PE1.0.1.jar",
@@ -1842,11 +1882,6 @@
     "modId": "refinedstorageaddons",
     "version": "0.10.0"
   },
-  "reforgedplaymod-1.20.1-0.3.1.jar": {
-    "jarName": "reforgedplaymod-1.20.1-0.3.1.jar",
-    "modId": "reforgedplaymod",
-    "version": "0.3.1"
-  },
   "refurbished_furniture-forge-1.20.1-1.0.14.jar": {
     "jarName": "refurbished_furniture-forge-1.20.1-1.0.14.jar",
     "modId": "refurbished_furniture",
@@ -1881,6 +1916,11 @@
     "jarName": "ritchiesprojectilelib-2.1.0+mc.1.20.1-forge.jar",
     "modId": "ritchiesprojectilelib",
     "version": "2.1.0"
+  },
+  "royalcrown-1.20.1-1.0.0.jar": {
+    "jarName": "royalcrown-1.20.1-1.0.0.jar",
+    "modId": "royalcrown",
+    "version": "1.0.0"
   },
   "rsrequestify-1.20.1-2.3.3.jar": {
     "jarName": "rsrequestify-1.20.1-2.3.3.jar",
@@ -1932,10 +1972,20 @@
     "modId": "simplyswords",
     "version": "1.56.0-1.20.1"
   },
+  "Sky\u0027s Placeables 2.0 BETA Forge 1.20.1.jar": {
+    "jarName": "Sky\u0027s Placeables 2.0 BETA Forge 1.20.1.jar",
+    "modId": "placeablesmod",
+    "version": "2.0"
+  },
   "SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar": {
     "jarName": "SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar",
     "modId": "skyvillages",
     "version": "1.0.4"
+  },
+  "sliceanddice-forge-3.4.1.jar": {
+    "jarName": "sliceanddice-forge-3.4.1.jar",
+    "modId": "sliceanddice",
+    "version": "3.4.1"
   },
   "smallcolonies 1.20.1 v1.2.jar": {
     "jarName": "smallcolonies 1.20.1 v1.2.jar",
@@ -1972,15 +2022,20 @@
     "modId": "sodiumoptionsapi",
     "version": "1.0.8"
   },
-  "sophisticatedbackpacks-1.20.1-3.23.23.1281.jar": {
-    "jarName": "sophisticatedbackpacks-1.20.1-3.23.23.1281.jar",
-    "modId": "sophisticatedbackpacks",
-    "version": "3.23.23.1281"
+  "solapplepie-1.20.1-2.3.0.jar": {
+    "jarName": "solapplepie-1.20.1-2.3.0.jar",
+    "modId": "solapplepie",
+    "version": "1.20.1-2.3.0"
   },
-  "sophisticatedcore-1.20.1-1.2.75.1033.jar": {
-    "jarName": "sophisticatedcore-1.20.1-1.2.75.1033.jar",
+  "sophisticatedbackpacks-1.20.1-3.23.26.1315.jar": {
+    "jarName": "sophisticatedbackpacks-1.20.1-3.23.26.1315.jar",
+    "modId": "sophisticatedbackpacks",
+    "version": "3.23.26.1315"
+  },
+  "sophisticatedcore-1.20.1-1.2.81.1091.jar": {
+    "jarName": "sophisticatedcore-1.20.1-1.2.81.1091.jar",
     "modId": "sophisticatedcore",
-    "version": "1.2.75.1033"
+    "version": "1.2.81.1091"
   },
   "sound-physics-remastered-forge-1.20.1-1.4.10.jar": {
     "jarName": "sound-physics-remastered-forge-1.20.1-1.4.10.jar",
@@ -1996,16 +2051,6 @@
     "jarName": "spawnanimations-v1.11-mc1.17-1.21.8-mod.jar",
     "modId": "spawnanimations",
     "version": "1.11+mod"
-  },
-  "spell_engine-0.15.11+1.20.1.jar": {
-    "jarName": "spell_engine-0.15.11+1.20.1.jar",
-    "modId": "spell_engine",
-    "version": "0.15.11+1.20.1"
-  },
-  "spell_power-0.12.0+1.20.1.jar": {
-    "jarName": "spell_power-0.12.0+1.20.1.jar",
-    "modId": "spell_power",
-    "version": "0.12.0+1.20.1"
   },
   "Spoiled-forge-1.20.1-2.2.0.jar": {
     "jarName": "Spoiled-forge-1.20.1-2.2.0.jar",
@@ -2037,10 +2082,15 @@
     "modId": "railways",
     "version": "1.6.12-alpha+forge-mc1.20.1"
   },
-  "StorageDrawers-forge-1.20.1-12.11.6.jar": {
-    "jarName": "StorageDrawers-forge-1.20.1-12.11.6.jar",
+  "storagedelight-25.06.26-1.20-forge.jar": {
+    "jarName": "storagedelight-25.06.26-1.20-forge.jar",
+    "modId": "storagedelight",
+    "version": "25.06.26-1.20-forge"
+  },
+  "StorageDrawers-forge-1.20.1-12.14.0.jar": {
+    "jarName": "StorageDrawers-forge-1.20.1-12.14.0.jar",
     "modId": "storagedrawers",
-    "version": "12.11.6"
+    "version": "12.14.0"
   },
   "Structory_1.20.x_v1.3.5.jar": {
     "jarName": "Structory_1.20.x_v1.3.5.jar",
@@ -2067,15 +2117,15 @@
     "modId": "structurify",
     "version": "1.0.18"
   },
-  "structurize-1.20.1-1.0.775-snapshot.jar": {
-    "jarName": "structurize-1.20.1-1.0.775-snapshot.jar",
+  "structurize-1.20.1-1.0.781-snapshot.jar": {
+    "jarName": "structurize-1.20.1-1.0.781-snapshot.jar",
     "modId": "structurize",
-    "version": "1.20.1-1.0.775-snapshot"
+    "version": "1.20.1-1.0.781-snapshot"
   },
-  "stylecolonies-1.14-1.20.1.jar": {
-    "jarName": "stylecolonies-1.14-1.20.1.jar",
+  "stylecolonies-1.20.1-1.15.31.jar": {
+    "jarName": "stylecolonies-1.20.1-1.15.31.jar",
     "modId": "stylecolonies",
-    "version": "1.14"
+    "version": "1.20.1-1.15.31"
   },
   "supermartijn642configlib-1.1.8-forge-mc1.20.jar": {
     "jarName": "supermartijn642configlib-1.1.8-forge-mc1.20.jar",
@@ -2291,6 +2341,11 @@
     "jarName": "voicechat-forge-1.20.1-2.5.35.jar",
     "modId": "voicechat",
     "version": "1.20.1-2.5.35"
+  },
+  "WarNTaxes-v2.4.4.jar": {
+    "jarName": "WarNTaxes-v2.4.4.jar",
+    "modId": "minecolonytax",
+    "version": "2.2"
   },
   "waystones-forge-1.20.1-14.1.17.jar": {
     "jarName": "waystones-forge-1.20.1-14.1.17.jar",
